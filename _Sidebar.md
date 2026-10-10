@@ -1,0 +1,36 @@
+[Home](Home)
+
+## Getting started
+
+- [Overview](Overview)
+- [Installation](Overview#installation)
+- [Quick start](Overview#quick-start)
+- [CLI commands](Overview#cli-commands)
+
+## Documentation
+
+- [Architecture](Architecture)
+- [Backup](Backup)
+- [Canvas](Canvas)
+- [Command Palette](Command-Palette)
+- [Configuration Reference](Configuration-Reference)
+- [Documentation Index](Documentation-Index)
+- [Draw](Draw)
+- [Editor](Editor)
+- [Encryption](Encryption)
+- [Graph View](Graph-View)
+- [Help](Help)
+- [Image Rendering](Image-Rendering)
+- [Keybind Presets](Keybind-Presets)
+- [List View](List-View)
+- [Outline](Outline)
+- [Setup](Setup)
+- [Subnotes](Subnotes)
+- [Templates](Templates)
+- [Theme System](Theme-System)
+
+## Project
+
+- [Changelog](Changelog)
+- [Contributing](Contributing)
+- [Roadmap](Roadmap)
