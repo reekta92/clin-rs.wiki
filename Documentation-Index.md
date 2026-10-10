@@ -1,4 +1,4 @@
-> Synced from [docs/INDEX.md](https://github.com/reekta92/clin-rs/blob/997446b3686282dd40becbcb8c8520e9178ce413/docs/INDEX.md). Edit the source file, not this wiki page.
+> Synced from [docs/INDEX.md](https://github.com/reekta92/clin-rs/blob/a64e2a2a46ea1eb62ccb6de39430cacce8757af6/docs/INDEX.md). Edit the source file, not this wiki page.
 
 # clin-rs Documentation
 
@@ -22,18 +22,18 @@ For installation, quickstart, and general project info, see the [README.md](Over
 - [CANVAS.md](Canvas) — Obsidian-compatible canvas view (pinstar): `.canvas` JSON schema, node types, interaction model, key types
 - [DRAW.md](Draw) — Freehand drawing canvas: `.draw` format, tool set, shape types, interaction
 - [OUTLINE.md](Outline) — Outline view: nested outline parsing, collapsible subtrees, jump-to-section editor navigation
-- [SETUP.md](Setup) — First-run setup wizard: theme/background/hint-bar/icon-mode/keybind-preset cycling with live preview
-- [HELP.md](Help) — Help view: 3-pane layout, 8 tabs, keybind index, tips, popup accordion
-- [EDITOR.md](Editor) — Editor view: READ/EDIT modes, find popup, soft-wrap, sidebars, wikilink previews, external editor
+- [SETUP.md](Setup) — First-run setup wizard: vault selection, layout, feature presets, appearance, and keybinds with live preview
+- [HELP.md](Help) — Help view: 3-pane layout, up to 8 feature-filtered tabs, keybind index, tips, popup accordion
+- [EDITOR.md](Editor) — Editor view: title/body editing and Markdown preview, find popup, soft-wrap, sidebars, wikilink previews, external editor
 
 ## Features
 
-- [ENCRYPTION.md](Encryption) — Zero-knowledge encryption: ChaCha20-Poly1305, key management, `.clin` file format, encrypt/decrypt workflow
+- [ENCRYPTION.md](Encryption) — Per-note encryption and its limits: ChaCha20-Poly1305, key management, `.clin` file format, encrypt/decrypt workflow
 - [THEME_SYSTEM.md](Theme-System) — Theme system: 19 built-in themes, color derivation, per-color overrides, AppThemeColors
 - [COMMAND_PALETTE.md](Command-Palette) — Command palette and Action trait: available actions, registration, how to add new actions
 - [TEMPLATES.md](Templates) — Note template system: TOML file format, template variables, CLI usage
 - [IMAGE_RENDERING.md](Image-Rendering) — Native image rendering: ratatui-image, sixel/kitty/iTerm protocols, [image] config, cache/worker
-- [SUBNOTES.md](Subnotes) — Subnotes: encrypted attached notes, grid tab, virtual tree folder, radial graph, manager popup
+- [SUBNOTES.md](Subnotes) — Subnotes: attached notes with parent-dependent encryption, grid tab, virtual tree folder, radial graph, manager popup
 
 ## Configuration
 
@@ -55,14 +55,14 @@ docs/
 ├── CANVAS.md             Obsidian-compatible canvas
 ├── DRAW.md               Freehand drawing
 ├── OUTLINE.md             Outline
-├── EDITOR.md             Editor: READ/EDIT modes, find, soft-wrap, sidebars, wikilinks
+├── EDITOR.md             Editor: title/body editing, preview, find, soft-wrap, sidebars, wikilinks
 ├── SETUP.md              First-run setup wizard
-├── ENCRYPTION.md         Zero-knowledge encryption
+├── ENCRYPTION.md         Per-note encryption and security limits
 ├── THEME_SYSTEM.md       Theme and color system
 ├── COMMAND_PALETTE.md    Command palette + Action trait
 ├── IMAGE_RENDERING.md    Native image rendering, ratatui-image, protocols
 ├── TEMPLATES.md          Note template system
-├── SUBNOTES.md           Subnotes: encrypted virtual notes, grid tab, radial graph
+├── SUBNOTES.md           Subnotes: virtual notes, encryption limits, grid tab, radial graph
 ├── CONFIG_REFERENCE.md   All config options
 ├── KEYBIND_PRESETS.md     Keybind presets and sequence syntax
 ```
