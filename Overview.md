@@ -1,4 +1,4 @@
-> Synced from [README.md](https://github.com/reekta92/clin-rs/blob/676f578518989bddf4a4e173d55bff8a6865f03d/README.md). Edit the source file, not this wiki page.
+> Synced from [README.md](https://github.com/reekta92/clin-rs/blob/feabd58697bd7402e7e6e0114c71acef352405dc/README.md). Edit the source file, not this wiki page.
 
 <div align="center">
 <img width="512" height="512" alt="clin logo" src="https://github.com/user-attachments/assets/80248532-f055-4b8e-beda-1a3eaafbd0ba" />
@@ -16,7 +16,7 @@
 
 [![CI](https://github.com/reekta92/clin-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/reekta92/clin-rs/actions/workflows/ci.yml)
 [![Release](https://github.com/reekta92/clin-rs/actions/workflows/release.yml/badge.svg)](https://github.com/reekta92/clin-rs/actions/workflows/release.yml)
-[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](https://github.com/reekta92/clin-rs/blob/676f578518989bddf4a4e173d55bff8a6865f03d/LICENSE)
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](https://github.com/reekta92/clin-rs/blob/feabd58697bd7402e7e6e0114c71acef352405dc/LICENSE)
 [![MSRV: 1.90.0](https://img.shields.io/badge/MSRV-1.90.0-orange.svg)](https://blog.rust-lang.org/2025/09/18/Rust-1.90.0/)
 [![GitHub release](https://img.shields.io/github/v/release/reekta92/clin-rs.svg?logo=github)](https://github.com/reekta92/clin-rs/releases)
 [![last commit](https://img.shields.io/github/last-commit/reekta92/clin-rs.svg)](https://github.com/reekta92/clin-rs/commits/main)
@@ -521,7 +521,7 @@ Contributions are welcome! See [CONTRIBUTING.md](Contributing) for guidelines.
 
 ## License
 
-Licensed under the [GNU General Public License v3.0](https://github.com/reekta92/clin-rs/blob/676f578518989bddf4a4e173d55bff8a6865f03d/LICENSE).
+Licensed under the [GNU General Public License v3.0](https://github.com/reekta92/clin-rs/blob/feabd58697bd7402e7e6e0114c71acef352405dc/LICENSE).
 
 ## Credits
 

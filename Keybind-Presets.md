@@ -1,4 +1,4 @@
-> Synced from [docs/KEYBIND_PRESETS.md](https://github.com/reekta92/clin-rs/blob/676f578518989bddf4a4e173d55bff8a6865f03d/docs/KEYBIND_PRESETS.md). Edit the source file, not this wiki page.
+> Synced from [docs/KEYBIND_PRESETS.md](https://github.com/reekta92/clin-rs/blob/feabd58697bd7402e7e6e0114c71acef352405dc/docs/KEYBIND_PRESETS.md). Edit the source file, not this wiki page.
 
 # Keybind Presets
 
@@ -97,6 +97,18 @@ Emacs mappings use Ctrl-heavy bindings for navigation and Ctrl-x prefix commands
 ## Count Prefixes
 
 Vim and Helix enable numeric count prefixes on navigation surfaces (for example `3j` or `3E`). Default and Emacs do not. Counts and sequences never apply to typing in text-input fields.
+
+## Shared Edit-View Mermaid Shortcut
+
+All presets inherit **Alt+m** for `toggle_mermaid_rendering`. Rendering starts on;
+the shortcut switches Mermaid fences in the main edit preview to/from ordinary
+code blocks without modifying note source. Preference lasts for the current
+clin session. Override under `[edit]` in your keybind file if desired.
+
+```toml
+[edit]
+toggle_mermaid_rendering = ["Alt+m"]
+```
 
 ## TOML Custom Keybind Sequence Syntax
 

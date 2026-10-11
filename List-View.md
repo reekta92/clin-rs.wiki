@@ -1,4 +1,4 @@
-> Synced from [docs/LIST_VIEW.md](https://github.com/reekta92/clin-rs/blob/676f578518989bddf4a4e173d55bff8a6865f03d/docs/LIST_VIEW.md). Edit the source file, not this wiki page.
+> Synced from [docs/LIST_VIEW.md](https://github.com/reekta92/clin-rs/blob/feabd58697bd7402e7e6e0114c71acef352405dc/docs/LIST_VIEW.md). Edit the source file, not this wiki page.
 
 # List View (Notes)
 
@@ -34,7 +34,7 @@ The Tree layout provides a hierarchical view of your folders and notes, similar 
 ## Previews and Rendering
 
 The List view features a configurable preview pane that renders the contents of the selected note:
-- **Markdown**: Renders formatted text, lists, and code blocks.
+- **Markdown**: Renders formatted text, lists, code blocks, and read-only terminal-native Mermaid flowcharts. Invalid/oversized diagrams retain source with a diagnostic; terminal substitutions are explicit. See [Mermaid previews](Editor#mermaid-flowchart-previews).
 - **Canvas Snapshots**: Shows a static preview of `.canvas` files.
 - **Draw Snapshots**: Shows a static preview of `.draw` files.
 - **Images**: Shows supported image files through terminal graphics when `[features] images` is enabled.
