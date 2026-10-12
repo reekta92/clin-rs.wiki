@@ -1,4 +1,4 @@
-> Synced from [docs/LIST_VIEW.md](https://github.com/reekta92/clin-rs/blob/feabd58697bd7402e7e6e0114c71acef352405dc/docs/LIST_VIEW.md). Edit the source file, not this wiki page.
+> Synced from [docs/LIST_VIEW.md](https://github.com/reekta92/clin-rs/blob/27b0e516f9713d13687d31a3bd6da7b328596788/docs/LIST_VIEW.md). Edit the source file, not this wiki page.
 
 # List View (Notes)
 
@@ -60,7 +60,7 @@ When creating a new note (via the "Create new..." tile or keyboard shortcuts), a
 ### Organization
 - **Pinning**: Important notes can be pinned to appear at the top of the grid or in the "Pinned" tab.
 - **Sorting**: Sort your notes by title or last modified date, ascending or descending. Default: modified, descending.
-- **Folders**: Organize notes into nested directories.
+- **Folders**: Organize notes into nested directories. A gear badge marks folders containing their own `.clin-template.toml` (not inherited-only variables); it appears beside the tree folder label or in the grid tile corner alongside its pin badge. With templates enabled, the config appears inside its folder as a muted selectable item regardless of hidden-file settings. Enter/double-click opens the validated config editor; the preview shows TOML. Configs are not counted/indexed as notes or included in bulk note actions. See [Template System](Templates#folder-local-custom-variables).
 
 ### Discovery
 - **Searching**: Use the built-in search popup to find notes by title or content.
