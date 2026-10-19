@@ -18,6 +18,7 @@ Pages are generated from `main`. To change documentation, edit the source file l
 - [Canvas](Canvas)
 - [Command Palette](Command-Palette)
 - [Configuration Reference](Configuration-Reference)
+- [Dependency Patches](Dependency-Patches)
 - [Documentation Index](Documentation-Index)
 - [Draw](Draw)
 - [Editor](Editor)

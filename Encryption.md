@@ -1,4 +1,4 @@
-> Synced from [docs/ENCRYPTION.md](https://github.com/reekta92/clin-rs/blob/27b0e516f9713d13687d31a3bd6da7b328596788/docs/ENCRYPTION.md). Edit the source file, not this wiki page.
+> Synced from [docs/ENCRYPTION.md](https://github.com/reekta92/clin-rs/blob/1fad0141e630342bb8e404e8540ba729f7cea7c9/docs/ENCRYPTION.md). Edit the source file, not this wiki page.
 
 # Encryption
 

@@ -14,6 +14,7 @@
 - [Canvas](Canvas)
 - [Command Palette](Command-Palette)
 - [Configuration Reference](Configuration-Reference)
+- [Dependency Patches](Dependency-Patches)
 - [Documentation Index](Documentation-Index)
 - [Draw](Draw)
 - [Editor](Editor)
