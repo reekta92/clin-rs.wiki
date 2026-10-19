@@ -1,10 +1,12 @@
-> Synced from [docs/KEYBIND_PRESETS.md](https://github.com/reekta92/clin-rs/blob/1fad0141e630342bb8e404e8540ba729f7cea7c9/docs/KEYBIND_PRESETS.md). Edit the source file, not this wiki page.
+> Synced from [docs/KEYBIND_PRESETS.md](https://github.com/reekta92/clin-rs/blob/09e5eb3b84eae35107dd74ca0fbd7ad081b6429a/docs/KEYBIND_PRESETS.md). Edit the source file, not this wiki page.
 
 # Keybind Presets
 
-This document details the editor-style keybind presets available in clin-rs: Helix, Vim, and Emacs.
+This document details the navigation keybind presets available in clin-rs: Helix, Vim, and Emacs.
 
 These presets apply to all navigation surfaces throughout the application (such as the main notes list, help view, graph view, and canvas), but **never affect text-input surfaces** (such as the note body editor, note title editor, search boxes, templates, tag managers, and popups).
+
+**Command palette:** `Ctrl+Space` and `F6` work in all nine views under every shipped preset. Remap `[global] command_palette` in the active preset file, including multi-key sequences. View bindings take priority over colliding global shortcut strokes. Notes/Bases aliases remain available; `Ctrl+p` keeps its existing editor and Emacs behavior. Palette body insertion requires editor Body focus. Modal dialogs and active gestures block opening.
 
 ---
 
@@ -28,7 +30,7 @@ enable_key_sequences = true
 
 ### Helix Preset
 
-Helix style mappings rely on the `Space` key as a leader key for application-level commands, and selection-first navigation.
+Helix style mappings rely on the `Space` key as a leader key for application-level commands, and application navigation.
 
 | View | Action | Key Sequence |
 |---|---|---|
@@ -57,7 +59,7 @@ Helix style mappings rely on the `Space` key as a leader key for application-lev
 
 ### Vim Preset
 
-Vim style mappings support standard hjkl navigation, double-key operators, and Ex-style colon commands.
+Vim style mappings support standard hjkl navigation, multi-key application commands and colon shortcuts.
 
 | View | Action | Key Sequence |
 |---|---|---|
@@ -123,3 +125,21 @@ quit = ["Ctrl+x Ctrl+c", "q"]
 
 Every token follows modifier parsing conventions (for example `Ctrl+Shift+Z`,
 `Alt+Key`).
+
+## Shared Bases Sidebar Shortcut
+
+All presets inherit **Ctrl+g Ctrl+b** (`toggle_bases`) in Edit. Place the cursor
+on a public `.base` wikilink to open its active-file sidebar; repeat to close it.
+Click a live region to use the configured `bases` bindings. Its command-palette
+binding expands the region into the full Bases view and opens the palette.
+Ctrl+Enter is an additional region expansion shortcut. Esc dismisses a popup,
+then returns focus to the containing surface.
+
+```toml
+[edit]
+toggle_bases = ["Ctrl+g Ctrl+b"]
+```
+
+## Shared frontmatter shortcut
+
+**F7** maps to `edit.toggle_frontmatter` in every preset. It opens and focuses the configured properties/raw-YAML region above Body; repeat to hide while retaining input. Remap it in the active keybind file with `toggle_frontmatter = ["Alt+f"]` under `[edit]`. `Ctrl+t` includes the region in focus cycling when visible. Body insertion/image actions remain scoped to Body. Unbound Ctrl+Space/F6 continue to open the contextual command palette.

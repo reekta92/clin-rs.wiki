@@ -1,4 +1,4 @@
-> Synced from [docs/SETUP.md](https://github.com/reekta92/clin-rs/blob/1fad0141e630342bb8e404e8540ba729f7cea7c9/docs/SETUP.md). Edit the source file, not this wiki page.
+> Synced from [docs/SETUP.md](https://github.com/reekta92/clin-rs/blob/09e5eb3b84eae35107dd74ca0fbd7ad081b6429a/docs/SETUP.md). Edit the source file, not this wiki page.
 
 # Setup Wizard
 
@@ -13,6 +13,11 @@ Technical docs for the setup wizard (`ViewMode::Setup`) — a first-run / onboar
 `ViewMode::Setup` is a first-run wizard, reopenable from command palette. It
 selects vault plus appearance and keybind preset. Vault changes rebootstrap
 same process; content is never copied. Use `clin storage migrate` explicitly.
+
+Palette-launched Theme and Navigation Preset selectors stay inside the palette.
+Changes preview immediately but remain pending until **Finish Setup**; Cancel
+retains its existing discard confirmation. Esc returns from a selector to the
+command list. Direct Setup controls retain their existing presentation.
 
 ---
 
@@ -58,7 +63,7 @@ The screen is centered both horizontally and vertically. The left column contain
 | Icons | `[Icons]` | Nerd / Unicode / None |
 | Layout | `[Layout]` | Notes view Grid / Tree |
 | Features | `[Features]` | Default / Expanded / Minimal / Custom feature toggles |
-| Keybinds | `[Keybinds]` | Default / Helix / Vim / Emacs |
+| Keybinds | `[Keybinds]` | Default / Helix / Vim / Emacs (navigation only) |
 ---
 
 ## Keybindings

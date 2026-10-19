@@ -1,4 +1,4 @@
-> Synced from [docs/GRAPH_VIEW.md](https://github.com/reekta92/clin-rs/blob/1fad0141e630342bb8e404e8540ba729f7cea7c9/docs/GRAPH_VIEW.md). Edit the source file, not this wiki page.
+> Synced from [docs/GRAPH_VIEW.md](https://github.com/reekta92/clin-rs/blob/09e5eb3b84eae35107dd74ca0fbd7ad081b6429a/docs/GRAPH_VIEW.md). Edit the source file, not this wiki page.
 
 # Graph View (Graf)
 
@@ -16,7 +16,7 @@ The graph view displays all notes as nodes with edges representing `[[wikilinks]
 
 ## Graph Construction
 
-Clin creates `graf::NodeSpec` values from note summaries (ID, title, encryption state, tags, folder, links), then delegates construction to upstream `graf::graph::build_graph()`:
+Clin creates `graf::NodeSpec` values from note summaries (ID, title, tags, folder, links), then delegates construction to upstream `graf::graph::build_graph()`:
 
 1. Exclude notes carrying a tag listed in `[graf.filter] exclude_tags`.
 2. Resolve links against titles case-insensitively; self-links and unresolved links do not create edges.
@@ -30,7 +30,6 @@ Clin does not expose an `exclude_patterns` graph option. Vault listing rules and
 pub struct GraphNodeData {
     pub note_id: String,
     pub title: String,
-    pub is_encrypted: bool,
     pub tags: Vec<String>,
     pub link_count: usize,
     pub folder: String,

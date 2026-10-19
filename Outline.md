@@ -1,4 +1,4 @@
-> Synced from [docs/OUTLINE.md](https://github.com/reekta92/clin-rs/blob/1fad0141e630342bb8e404e8540ba729f7cea7c9/docs/OUTLINE.md). Edit the source file, not this wiki page.
+> Synced from [docs/OUTLINE.md](https://github.com/reekta92/clin-rs/blob/09e5eb3b84eae35107dd74ca0fbd7ad081b6429a/docs/OUTLINE.md). Edit the source file, not this wiki page.
 
 # Outline View
 

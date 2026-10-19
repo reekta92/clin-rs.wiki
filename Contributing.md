@@ -1,4 +1,4 @@
-> Synced from [CONTRIBUTING.md](https://github.com/reekta92/clin-rs/blob/1fad0141e630342bb8e404e8540ba729f7cea7c9/CONTRIBUTING.md). Edit the source file, not this wiki page.
+> Synced from [CONTRIBUTING.md](https://github.com/reekta92/clin-rs/blob/09e5eb3b84eae35107dd74ca0fbd7ad081b6429a/CONTRIBUTING.md). Edit the source file, not this wiki page.
 
 # Contributing to clin
 
@@ -23,6 +23,19 @@ This produces:
 - **Linux packages:** `.deb` (x86_64 + aarch64), `.rpm` (x86_64 + aarch64), AppImage (x86_64), AUR (`clin-rs-bin`)
 - **Other package managers:** crates.io; Nix consumes the repository flake (no separate release publish step)
 - **Artifacts:** changelog, .tar.xz, .tar.gz, .zip, .dmg
+
+### Application icons
+
+`assets/icon.svg` is the source for the application icon, including the README logo.
+After editing it, run `python3 .github/scripts/generate_icons.py` (requires
+`rsvg-convert` from librsvg and Python Pillow) and commit the generated
+`assets/clin.png`, `clin.ico`, and `assets/clin.icns` together.
+
+Linux packages install the SVG and PNG into the `hicolor` icon theme, and Windows
+builds embed the ICO in `clin.exe`. macOS archives and DMGs include `clin.app`,
+which uses the ICNS and launches the bundled terminal executable in Terminal.
+The shared release workflow in `reekta92/.github` includes these assets in release
+archives so the AUR package can install the same desktop launcher and icons.
 
 ### Required repository secrets
 
@@ -82,4 +95,4 @@ Use the [Feature Request](https://github.com/reekta92/clin-rs/issues/new?templat
 
 ## License
 
-By contributing, you agree that your contributions will be licensed under the [GPL-3.0 License](https://github.com/reekta92/clin-rs/blob/1fad0141e630342bb8e404e8540ba729f7cea7c9/LICENSE).
+By contributing, you agree that your contributions will be licensed under the [GPL-3.0 License](https://github.com/reekta92/clin-rs/blob/09e5eb3b84eae35107dd74ca0fbd7ad081b6429a/LICENSE).

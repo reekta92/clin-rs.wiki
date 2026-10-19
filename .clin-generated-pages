@@ -1,5 +1,6 @@
 Architecture.md
-Backup.md
+Bases-Acceptance.md
+Bases.md
 Canvas.md
 Changelog.md
 Command-Palette.md
@@ -9,7 +10,6 @@ Dependency-Patches.md
 Documentation-Index.md
 Draw.md
 Editor.md
-Encryption.md
 Graph-View.md
 Help.md
 Home.md
@@ -23,5 +23,6 @@ Setup.md
 Subnotes.md
 Templates.md
 Theme-System.md
+Upgrading.md
 _Footer.md
 _Sidebar.md

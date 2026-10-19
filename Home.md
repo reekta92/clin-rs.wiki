@@ -14,7 +14,8 @@ Pages are generated from `main`. To change documentation, edit the source file l
 ## Documentation
 
 - [Architecture](Architecture)
-- [Backup](Backup)
+- [Bases](Bases)
+- [Bases Acceptance](Bases-Acceptance)
 - [Canvas](Canvas)
 - [Command Palette](Command-Palette)
 - [Configuration Reference](Configuration-Reference)
@@ -22,7 +23,6 @@ Pages are generated from `main`. To change documentation, edit the source file l
 - [Documentation Index](Documentation-Index)
 - [Draw](Draw)
 - [Editor](Editor)
-- [Encryption](Encryption)
 - [Graph View](Graph-View)
 - [Help](Help)
 - [Image Rendering](Image-Rendering)
@@ -33,6 +33,7 @@ Pages are generated from `main`. To change documentation, edit the source file l
 - [Subnotes](Subnotes)
 - [Templates](Templates)
 - [Theme System](Theme-System)
+- [Upgrading](Upgrading)
 
 ## Project
 

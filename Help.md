@@ -1,4 +1,4 @@
-> Synced from [docs/HELP.md](https://github.com/reekta92/clin-rs/blob/1fad0141e630342bb8e404e8540ba729f7cea7c9/docs/HELP.md). Edit the source file, not this wiki page.
+> Synced from [docs/HELP.md](https://github.com/reekta92/clin-rs/blob/09e5eb3b84eae35107dd74ca0fbd7ad081b6429a/docs/HELP.md). Edit the source file, not this wiki page.
 
 # Help View
 
@@ -19,11 +19,11 @@ The help view has up to 8 tabs in order. Disabled-feature tabs are omitted:
 | 3 | **Graph** | Visualize your notes as a force-directed graph |
 | 4 | **Draw** | Freehand strokes, shapes, and text on a drawing canvas |
 | 5 | **Canvas** | Infinite pinstar canvas for connecting notes and drawings |
-| 6 | **Backup** | Git-backed vault backup dashboard |
-| 7 | **Templates** | Reusable note templates with variable substitution |
-| 8 | **About** | Application metadata, config paths, CLI reference |
+| 6 | **Templates** | Reusable note templates with variable substitution |
+| 7 | **About** | Application metadata, config paths, CLI reference |
+| 8 | **Bases** | Public queries, four layouts, guarded authoring and live-region bindings |
 
-Digits `1`–`8` jump to visible tabs by position; `Tab`/`Right` and `Shift+Tab`/`Left` cycle them. If a custom help binding matches a digit, it takes precedence.
+Digits `1`–`9` jump to visible tabs by position; `Tab`/`Right` and `Shift+Tab`/`Left` cycle them. If a custom help binding matches a digit, it takes precedence.
 
 ## Keybind Index
 
@@ -57,3 +57,7 @@ Digit jumps (`1`–`8`) and popup accordion keys (`n`/`N`) are fallback handlers
 - [ARCHITECTURE.md](Architecture) — event loop, rendering pipeline
 - [CONFIG_REFERENCE.md](Configuration-Reference) — full configuration reference
 - [KEYBIND_PRESETS.md](Keybind-Presets) — keybind presets and sequence syntax
+
+Bases contextual help uses the live configurable `bases` keymap. Editor help also
+lists the `Ctrl+g Ctrl+b` Bases-sidebar chord. Click an embedded region to activate
+its keymap; Esc closes a region popup before returning focus to its host.

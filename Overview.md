@@ -1,22 +1,21 @@
-> Synced from [README.md](https://github.com/reekta92/clin-rs/blob/1fad0141e630342bb8e404e8540ba729f7cea7c9/README.md). Edit the source file, not this wiki page.
+> Synced from [README.md](https://github.com/reekta92/clin-rs/blob/09e5eb3b84eae35107dd74ca0fbd7ad081b6429a/README.md). Edit the source file, not this wiki page.
 
 <div align="center">
-<img width="512" height="512" alt="clin logo" src="https://github.com/user-attachments/assets/80248532-f055-4b8e-beda-1a3eaafbd0ba" />
- 
-# clin
+<img width="256" height="256" alt="clin logo" src="https://raw.githubusercontent.com/reekta92/clin-rs/09e5eb3b84eae35107dd74ca0fbd7ad081b6429a/assets/icon.svg" />
 
 **A TUI reimagination of [Obsidian](https://obsidian.md/) — feature-packed note management in your terminal.**
 
 <div align="center">
-
+ 
 [![Patreon](https://img.shields.io/badge/Patreon-Support%20clin-f96854.svg?logo=patreon&logoColor=white)](https://www.patreon.com/MehmetDag/posts/clin-rs-project-163784358)
 [![GitHub Downloads](https://img.shields.io/github/downloads/reekta92/clin-rs/total?label=Source&color=2ea44f&logo=github)](https://github.com/reekta92/clin-rs/releases)
 [![Crates.io Downloads](https://img.shields.io/crates/d/clin-rs?label=crates.io&color=2ea44f&logo=rust)](https://crates.io/crates/clin-rs)
+
 </div>
 
 [![CI](https://github.com/reekta92/clin-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/reekta92/clin-rs/actions/workflows/ci.yml)
 [![Release](https://github.com/reekta92/clin-rs/actions/workflows/release.yml/badge.svg)](https://github.com/reekta92/clin-rs/actions/workflows/release.yml)
-[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](https://github.com/reekta92/clin-rs/blob/1fad0141e630342bb8e404e8540ba729f7cea7c9/LICENSE)
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](https://github.com/reekta92/clin-rs/blob/09e5eb3b84eae35107dd74ca0fbd7ad081b6429a/LICENSE)
 [![MSRV: 1.90.0](https://img.shields.io/badge/MSRV-1.90.0-orange.svg)](https://blog.rust-lang.org/2025/09/18/Rust-1.90.0/)
 [![GitHub release](https://img.shields.io/github/v/release/reekta92/clin-rs.svg?logo=github)](https://github.com/reekta92/clin-rs/releases)
 [![last commit](https://img.shields.io/github/last-commit/reekta92/clin-rs.svg)](https://github.com/reekta92/clin-rs/commits/main)
@@ -77,18 +76,16 @@ Drop an existing Obsidian vault into `clin` and it works out of the box. Native 
 - **Editor view** — title/body editing with optional Markdown preview, built-in find popup, soft-wrap toggle, sidebars with wikilink previews, mouse support, line numbers, undo/redo, editor context menu, external editor integration, insert-date action. See [EDITOR.md](Editor).
 - **Graph view** — fully integrated force-directed graph visualization of your note corpus. Edges from `[[wikilinks]]`. Physics simulation, minimap, legend, search, configurable colors and layout. See [GRAPH_VIEW.md](Graph-View).
 - **Canvas view** — Obsidian-compatible `.canvas` file format. Place text/file/link/group/image nodes on an infinite 2D canvas, connect them with edges. Right-click context menu, mouse-drag panning, zoom-to-cursor, drag, resize, zoom. See [CANVAS.md](Canvas).
-- **Draw view** — freehand drawing canvas with shapes (rect, ellipse, diamond, line, arrow), text, draw smoothing (binomial filter), mouse-drag panning, zoom-to-cursor, and eraser tool. `.draw` file format. See [DRAW.md](Draw).
+- **Draw view** — powered by the reusable [draw-rs](https://github.com/reekta92/draw-rs) engine and its standalone `draw` app; freehand drawing canvas with shapes (rect, ellipse, diamond, line, arrow), text, draw smoothing (binomial filter), mouse-drag panning, zoom-to-cursor, and eraser tool. `.draw` file format. See [DRAW.md](Draw).
 - **Outline view** — view to see the content of a `.md` file as a tree with headers being the parents and content being the children.
 - **Help view** — tabbed in-app reference with auto-generated keybind index, per-view descriptions, popup accordion, and preset-aware tips. See [HELP.md](Help).
-- **Subnotes** — virtual notes attached to physical notes (encrypted only under encrypted parents), with a browsable grid tab, virtual tree folder, radial graph, and manager popup. See [SUBNOTES.md](Subnotes).
+- **Subnotes** — virtual notes attached to physical notes, with a browsable grid tab, virtual tree folder, radial graph, and manager popup. See [SUBNOTES.md](Subnotes).
 - **Image rendering** — native pixel image rendering via `ratatui-image` (sixel/kitty/iTerm) in canvas, notes preview, and editor preview. See [IMAGE_RENDERING.md](Image-Rendering).
-- **Git backup** — backup system using `git` as backend, initialize a repository and backup your notes automatically.
-- **Command palette** (Ctrl+P) — extensible action system with encrypt/decrypt, theme switcher, OCR paste, canvas/draw creation, graph view. See [COMMAND_PALETTE.md](Command-Palette).
+- **Command palette** (Ctrl+P) — extensible action system with theme switcher, OCR paste, canvas/draw creation, graph view. See [COMMAND_PALETTE.md](Command-Palette).
 - **Theme system** — 19 built-in themes (default, TokyoNight, CatppuccinMocha, OneDark, Gruvbox, Dracula, Nord, RosePine, Everforest, Kanagawa, Solarized, Catppuccin Frappé, Catppuccin Macchiato, Rose Pine Moon, Gruvbox Material, GitHub Dark, Ayu Mirage, Synthwave '84, Material), transparent/solid backgrounds, per-color overrides. See [THEME_SYSTEM.md](Theme-System).
 - **Custom themes** — drop-in TOML themes in the active configuration directory’s `themes/` subdirectory, no recompile needed. See [THEME_SYSTEM.md](Theme-System).
 - **Status line customization** — fully configurable status headers and footers per view layout via the `[statusline]` configuration section. See [CONFIG_REFERENCE.md](Configuration-Reference).
 
-- **Encryption** — on-demand ChaCha20-Poly1305 AEAD per-note encryption. `.clin` files with plaintext frontmatter for fast summary loading. See [ENCRYPTION.md](Encryption).
 - **Obsidian .canvas import** — existing Obsidian canvas files are read and rendered, with image files displayed through terminal graphics or fallback placeholders. See [compatibility limits](Canvas#obsidian-compatibility).
 - **Templates** — TOML-based note templates with variable substitution (`{date}`, `{time}`, `{weekday}`, etc.). See [TEMPLATES.md](Templates).
 - **Goals system** — daily word-count and note-count goals with in-app progress bars. Configurable via `[goals]` config section and command palette.
@@ -98,7 +95,7 @@ Drop an existing Obsidian vault into `clin` and it works out of the box. Native 
 
 ## Dependencies
 These are highly recommended for the best experience:
-- **A nerd font** — required for rendering **glyphs** which are highly used around the UI. `Jetbrains Mono Nerd Font` is highly recommended, see [nerd fonts.](https://www.nerdfonts.com/font-downloads)
+- **A Nerd Font** — recommended for `icon_mode = "nerd"`. `JetBrains Mono Nerd Font` works well; see [Nerd Fonts](https://www.nerdfonts.com/font-downloads). Use `"unicode"` for single-cell text symbols with a regular monospace font, or `"none"` for text labels without decorative icons. Both portable modes also replace Powerline separators.
 - **A modern terminal** — such as `kitty`, `ghostty`, `alacritty`, `foot` etc. preferably a terminal with **image protocol support**. **Note that some shortcuts might conflict with a specific terminals shortcuts** in that case you can either customize the shortcuts of the `clin` or your terminal to avoid conflicts.
 
 ---
@@ -294,13 +291,14 @@ cp -r /Volumes/clin/clin.app /Applications/
 hdiutil detach /Volumes/clin
 
 # Or using .tar.gz
-tar -xzf clin-rs-aarch64-apple-darwin.tar.gz
+tar -xzf clin-rs-aarch64-unknown-linux-gnu.tar.gz
 chmod +x clin
 mkdir -p ~/.local/bin
 mv clin ~/.local/bin/
 ```
 
 Apple Silicon only (no Intel build ships).
+The included `clin.app` opens clin in Terminal and uses the application icon in Finder.
 
 </details>
 
@@ -333,27 +331,25 @@ CLI templates currently insert the literal body without variable substitution or
 
 ## Features
 
+**Plaintext-only:** backup and encryption features have been removed. Existing encrypted notes and recovery records require the previous release; files and keys are preserved. Read [Upgrading](Upgrading) before opening an encrypted vault.
+
 | View | Purpose | Key Actions |
 |---|---|---|
 | **List / Notes** | Browse, search, filter, manage notes | Grid/Tree layout, format chooser, folders, tags, sort, pin, markdown preview, search, trash, copy/move/delete; Subnotes grid + radial graph |
 | **Editor** | Write and edit notes | Title + body, undo/redo, mouse support, line numbers, markdown preview pane, external editor |
 | **Graph** | Visualize note connections | Force-directed layout, [[wikilinks]] edges, physics, preview pane, minimap, legend, search, grid, configurable colors |
-| **Backup** | Git-based vault versioning | Status (staged/unstaged), commit history, diff preview, auto-push, remote sync |
 | **Canvas** | Obsidian-compatible node/edge canvas | Text/file/link/group nodes, edges, drag/resize, context menu, raw JSON editor |
 | **Draw** | Freehand drawing and shapes | Stroke, rect/ellipse/diamond/line/arrow, text, eraser, pan/zoom |
 | **Outline** | Note outline and navigation | Header-based tree parsing, collapsible sections, jump-to-section |
 | **Setup Wizard** | First-run onboarding / reopenable via palette | Theme/background/hint-bar/icon-mode/keybind-preset cycling with live markdown preview |
-| **Help** | In-app keybind + feature reference | Up to eight tabs (Notes/Editor/Graph/Draw/Canvas/Backup/Templates/About), filtered by enabled features; search, popup accordion, preset-aware tips |
 
 | Feature | Description |
 |---|---|
-| **Command Palette** (Ctrl+P) | Extensible action system: encrypt, decrypt, theme switch, OCR paste, create canvas/draw, open graph |
-| **Encryption** | Per-note ChaCha20-Poly1305, `.clin` files, on-demand encrypt/decrypt; local plaintext key, visible unauthenticated frontmatter |
 | **Templates** | TOML-based with `{date}`, `{time}`, `{weekday}` variables |
 | **Themes** | 19 built-in themes, transparent/solid backgrounds, per-color overrides, Nerd Font/Unicode/None icon modes, 13 hint-bar styles |
 | **Goals** | Daily word-count and note-count goals with in-app progress bars, configurable via `[goals]` |
 | **Import** | File/CSV/JSON/URL/Clipboard → new note or append to current; PDF/DOCX/HTML via external converters |
-| **Keybinds** | Fully customizable through active-preset keybind files, with Helix/Vim/Emacs presets |
+| **Keybinds** | Fully customizable through active-preset keybind files, with navigation-only Helix/Vim/Emacs presets (not modal body editing) |
 | **OCR** | Clipboard image to text via `tesseract` (optional dependency) |
 
 ---
@@ -370,7 +366,6 @@ See the [full configuration reference](Configuration-Reference) for all availabl
 [features]
 images = true
 calendar = true
-backup = false
 
 [core]
 storage_path = "/path/to/your/vault"
@@ -389,7 +384,6 @@ hint_bar_style = "classic"
 [list]
 preview_enabled = true
 preview_position = "right"
-preview_encryption = false
 show_file_size = false
 date_format = "%Y-%m-%d"
 density = "comfortable"
@@ -486,18 +480,16 @@ Browse the [GitHub Wiki](https://github.com/reekta92/clin-rs/wiki) for all proje
 - [Keybind Presets](Keybind-Presets) — Helix, Vim, and Emacs presets and sequence syntax
 - [Graph View](Graph-View) — force-directed graph visualization
 - [Canvas](Canvas) — Obsidian-compatible canvas view
-- [Backup](Backup) — Git-based backup dashboard: vault state, history, diff preview, automation
 
 - [Draw](Draw) — freehand drawing canvas
 - [Outline](Outline) — nested outline navigation
 - [Editor](Editor) — title/body editing, find, soft-wrap, sidebars, wikilink previews
-- [Encryption](Encryption) — ChaCha20-Poly1305 per-note encryption
 - [Help](Help) — 3-pane help view: tabs, keybind index, tips, popup accordion
 - [Image Rendering](Image-Rendering) — ratatui-image pixel rendering, protocols, [image] config
 - [Theme System](Theme-System) — built-in themes and customization
 - [Setup](Setup) — first-run setup wizard
 - [Command Palette](Command-Palette) — extensible action system
-- [Subnotes](Subnotes) — attached notes, parent-dependent encryption, grid tab, radial graph, manager popup
+- [Subnotes](Subnotes) — attached plaintext notes, grid tab, radial graph, manager popup
 - [Templates](Templates) — TOML-based note templates
 
 
@@ -521,8 +513,20 @@ Contributions are welcome! See [CONTRIBUTING.md](Contributing) for guidelines.
 
 ## License
 
-Licensed under the [GNU General Public License v3.0](https://github.com/reekta92/clin-rs/blob/1fad0141e630342bb8e404e8540ba729f7cea7c9/LICENSE).
+Licensed under the [GNU General Public License v3.0](https://github.com/reekta92/clin-rs/blob/09e5eb3b84eae35107dd74ca0fbd7ad081b6429a/LICENSE).
 
 ## Credits
 
 Built with [Ratatui](https://ratatui.rs), [Crossterm](https://github.com/crossterm-rs/crossterm), upstream [graf](https://github.com/reekta92/graf-rs) (fdg-sim physics), and [pinstar](https://github.com/reekta92/pinstar). Markdown preview via built-in comrak/syntect renderer.
+
+Create a note from shell input without opening the TUI:
+
+```sh
+printf 'Meeting notes\n' | clin notes new --stdin 'Meeting'
+clin notes new 'Imported' < notes.txt
+```
+
+Input must be UTF-8 and at most 16 MiB. `--stdin` conflicts with `--body`.
+Explicit empty stdin creates an empty body; implicitly detected empty stdin
+keeps template content. See [Editor](Editor#clipboard-transport) for
+native clipboard, SSH/OSC 52, tmux, and app-local fallback behavior.

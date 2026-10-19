@@ -10,7 +10,8 @@
 ## Documentation
 
 - [Architecture](Architecture)
-- [Backup](Backup)
+- [Bases](Bases)
+- [Bases Acceptance](Bases-Acceptance)
 - [Canvas](Canvas)
 - [Command Palette](Command-Palette)
 - [Configuration Reference](Configuration-Reference)
@@ -18,7 +19,6 @@
 - [Documentation Index](Documentation-Index)
 - [Draw](Draw)
 - [Editor](Editor)
-- [Encryption](Encryption)
 - [Graph View](Graph-View)
 - [Help](Help)
 - [Image Rendering](Image-Rendering)
@@ -29,6 +29,7 @@
 - [Subnotes](Subnotes)
 - [Templates](Templates)
 - [Theme System](Theme-System)
+- [Upgrading](Upgrading)
 
 ## Project
 
