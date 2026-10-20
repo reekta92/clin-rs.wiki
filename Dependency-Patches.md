@@ -1,4 +1,4 @@
-> Synced from [docs/DEPENDENCY_PATCHES.md](https://github.com/reekta92/clin-rs/blob/09e5eb3b84eae35107dd74ca0fbd7ad081b6429a/docs/DEPENDENCY_PATCHES.md). Edit the source file, not this wiki page.
+> Synced from [docs/DEPENDENCY_PATCHES.md](https://github.com/reekta92/clin-rs/blob/9a1d95c6250f3820690ad1716e745d1b6c965404/docs/DEPENDENCY_PATCHES.md). Edit the source file, not this wiki page.
 
 # Dependency compatibility patches
 
@@ -42,7 +42,7 @@ malformed frontmatter, opaque tagged values, aliases, LF/CRLF, comments, body
 preservation, Base authoring, legacy opaque-data preservation, and native Mermaid
 previews. New recovery records use version 2; legacy encrypted formats remain untouched.
 
-Run `development/scripts/check.sh` for the complete clin gates. `cargo tree -i
+Run `scripts/check.sh` for the complete clin gates. `cargo tree -i
 yaml_serde` should show the shared maintained backend; `unsafe-libyaml`,
 `serde_yaml`, and `serde_yaml_ng` packages must be absent from `Cargo.lock`.
 

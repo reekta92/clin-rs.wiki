@@ -1,4 +1,4 @@
-> Synced from [CHANGELOG.md](https://github.com/reekta92/clin-rs/blob/09e5eb3b84eae35107dd74ca0fbd7ad081b6429a/CHANGELOG.md). Edit the source file, not this wiki page.
+> Synced from [CHANGELOG.md](https://github.com/reekta92/clin-rs/blob/9a1d95c6250f3820690ad1716e745d1b6c965404/CHANGELOG.md). Edit the source file, not this wiki page.
 
 # Changelog
 

@@ -1,4 +1,4 @@
-> Synced from [docs/DRAW.md](https://github.com/reekta92/clin-rs/blob/09e5eb3b84eae35107dd74ca0fbd7ad081b6429a/docs/DRAW.md). Edit the source file, not this wiki page.
+> Synced from [docs/DRAW.md](https://github.com/reekta92/clin-rs/blob/9a1d95c6250f3820690ad1716e745d1b6c965404/docs/DRAW.md). Edit the source file, not this wiki page.
 
 # Draw View
 
@@ -211,9 +211,10 @@ exist. It uses default Draw bindings, local help and a textarea-local text
 clipboard, without vault discovery or clin configuration. See the upstream README
 for library embedding and terminal restoration behavior.
 
-For paired development, temporarily replace the Git dependency with
-`draw = { package = "draw-rs", path = "../draw-rs" }`. Restore the immutable Git
-revision and regenerate `Cargo.lock` before committing the final integration.
+For paired development, run `python3 scripts/check_upstream.py ../draw-rs` from
+the Clin root. It tests the candidate against committed Clin without changing
+the original manifest or lockfile. See
+[checking upstream libraries](Contributing#checking-upstream-libraries).
 The package is GPL-3.0-only and preserves clin source attribution.
 
 ## API migration
