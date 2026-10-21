@@ -1,4 +1,4 @@
-> Synced from [docs/INDEX.md](https://github.com/reekta92/clin-rs/blob/9a1d95c6250f3820690ad1716e745d1b6c965404/docs/INDEX.md). Edit the source file, not this wiki page.
+> Synced from [docs/INDEX.md](https://github.com/reekta92/clin-rs/blob/eeb1625093fa295bad6f29396f01dc4d699555a2/docs/INDEX.md). Edit the source file, not this wiki page.
 
 # clin-rs Documentation
 
@@ -13,7 +13,9 @@ For installation, quickstart, and general project info, see the [README.md](Over
 ## Core Architecture
 
 - [ARCHITECTURE.md](Architecture) — System architecture: view state machine, event loop, rendering pipeline, data flow, threading model, module map
-- [DEPENDENCY_PATCHES.md](Dependency-Patches) — Pinned compatibility forks, maintained YAML backend, safety evidence, and update policy
+- [DEPENDENCY_PATCHES.md](Dependency-Patches) — Published compatibility parser, maintained YAML backend, safety evidence, and update policy
+- [DEVELOPMENT.md](Development) — Repository roles, workspace, CI and coordinated changes
+- [RELEASE_CHECKLIST.md](Release-Checklist) — Release blockers, automated proof and interactive acceptance
 
 ## Views
 

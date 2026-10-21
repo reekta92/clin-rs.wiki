@@ -1,7 +1,7 @@
-> Synced from [README.md](https://github.com/reekta92/clin-rs/blob/9a1d95c6250f3820690ad1716e745d1b6c965404/README.md). Edit the source file, not this wiki page.
+> Synced from [README.md](https://github.com/reekta92/clin-rs/blob/eeb1625093fa295bad6f29396f01dc4d699555a2/README.md). Edit the source file, not this wiki page.
 
 <div align="center">
-<img width="256" height="256" alt="clin logo" src="https://raw.githubusercontent.com/reekta92/clin-rs/9a1d95c6250f3820690ad1716e745d1b6c965404/assets/icon.svg" />
+<img width="256" height="256" alt="clin logo" src="https://raw.githubusercontent.com/reekta92/clin-rs/eeb1625093fa295bad6f29396f01dc4d699555a2/assets/icon.svg" />
 
 **A TUI reimagination of [Obsidian](https://obsidian.md/) — feature-packed note management in your terminal.**
 
@@ -15,7 +15,7 @@
 
 [![CI](https://github.com/reekta92/clin-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/reekta92/clin-rs/actions/workflows/ci.yml)
 [![Release](https://github.com/reekta92/clin-rs/actions/workflows/release.yml/badge.svg)](https://github.com/reekta92/clin-rs/actions/workflows/release.yml)
-[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](https://github.com/reekta92/clin-rs/blob/9a1d95c6250f3820690ad1716e745d1b6c965404/LICENSE)
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](https://github.com/reekta92/clin-rs/blob/eeb1625093fa295bad6f29396f01dc4d699555a2/LICENSE)
 [![MSRV: 1.90.0](https://img.shields.io/badge/MSRV-1.90.0-orange.svg)](https://blog.rust-lang.org/2025/09/18/Rust-1.90.0/)
 [![GitHub release](https://img.shields.io/github/v/release/reekta92/clin-rs.svg?logo=github)](https://github.com/reekta92/clin-rs/releases)
 [![last commit](https://img.shields.io/github/last-commit/reekta92/clin-rs.svg)](https://github.com/reekta92/clin-rs/commits/main)
@@ -28,7 +28,7 @@
 ## About
 `clin` is a free, open-source terminal note manager inspired by Obsidian. It packs Obsidian's core features — markdown editing and rendering, `.canvas` files, and a force-directed graph view — into a single Rust binary, while keeping the UI approachable.
 
-Drop an existing Obsidian vault into `clin` and it works out of the box. Native image rendering is supported via `ratatui-image` (sixel/kitty/iTerm/halfblocks auto-detected; controlled by `[features] images = true`). Databases and Obsidian plugins are not supported.
+Open an existing Obsidian vault in `clin` to use public Markdown, Canvas and Bases workflows. Native image rendering uses `ratatui-image` (sixel/kitty/iTerm/halfblocks auto-detected; controlled by `[features] images = true`). See [Bases compatibility](Bases) and [upgrade requirements](Upgrading) before migrating a vault. Obsidian plugins are not executed.
 
 ## Screenshots
 
@@ -81,7 +81,7 @@ Drop an existing Obsidian vault into `clin` and it works out of the box. Native 
 - **Help view** — tabbed in-app reference with auto-generated keybind index, per-view descriptions, popup accordion, and preset-aware tips. See [HELP.md](Help).
 - **Subnotes** — virtual notes attached to physical notes, with a browsable grid tab, virtual tree folder, radial graph, and manager popup. See [SUBNOTES.md](Subnotes).
 - **Image rendering** — native pixel image rendering via `ratatui-image` (sixel/kitty/iTerm) in canvas, notes preview, and editor preview. See [IMAGE_RENDERING.md](Image-Rendering).
-- **Command palette** (Ctrl+P) — extensible action system with theme switcher, OCR paste, canvas/draw creation, graph view. See [COMMAND_PALETTE.md](Command-Palette).
+- **Command palette** (Ctrl+Space or F6) — contextual actions across all views, including theme switching, OCR paste, canvas/draw creation and navigation. Bindings are configurable. See [COMMAND_PALETTE.md](Command-Palette).
 - **Theme system** — 19 built-in themes (default, TokyoNight, CatppuccinMocha, OneDark, Gruvbox, Dracula, Nord, RosePine, Everforest, Kanagawa, Solarized, Catppuccin Frappé, Catppuccin Macchiato, Rose Pine Moon, Gruvbox Material, GitHub Dark, Ayu Mirage, Synthwave '84, Material), transparent/solid backgrounds, per-color overrides. See [THEME_SYSTEM.md](Theme-System).
 - **Custom themes** — drop-in TOML themes in the active configuration directory’s `themes/` subdirectory, no recompile needed. See [THEME_SYSTEM.md](Theme-System).
 - **Status line customization** — fully configurable status headers and footers per view layout via the `[statusline]` configuration section. See [CONFIG_REFERENCE.md](Configuration-Reference).
@@ -513,7 +513,7 @@ Contributions are welcome! See [CONTRIBUTING.md](Contributing) for guidelines.
 
 ## License
 
-Licensed under the [GNU General Public License v3.0](https://github.com/reekta92/clin-rs/blob/9a1d95c6250f3820690ad1716e745d1b6c965404/LICENSE).
+Licensed under the [GNU General Public License v3.0](https://github.com/reekta92/clin-rs/blob/eeb1625093fa295bad6f29396f01dc4d699555a2/LICENSE).
 
 ## Credits
 

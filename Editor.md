@@ -1,4 +1,4 @@
-> Synced from [docs/EDITOR.md](https://github.com/reekta92/clin-rs/blob/9a1d95c6250f3820690ad1716e745d1b6c965404/docs/EDITOR.md). Edit the source file, not this wiki page.
+> Synced from [docs/EDITOR.md](https://github.com/reekta92/clin-rs/blob/eeb1625093fa295bad6f29396f01dc4d699555a2/docs/EDITOR.md). Edit the source file, not this wiki page.
 
 # Editor View
 
@@ -68,7 +68,7 @@ and wrapped sub-row, rather than copying screen row numbers. Diagram height may 
 are recalculated on resizing and wrapping changes; independent preview scrolling
 lasts until the editor anchor moves or preview content is rebuilt.
 
-The native parser is pinned to `merman-core` 0.6.0. Nodes, nested subgraphs,
+The native parser uses `merman-core-clin` 0.6.0 with the upstream 0.6 parser API. Nodes, nested subgraphs,
 directions, edge labels/markers, classes and basic terminal colors are retained.
 Specialized shapes use labelled outlines; HTML/Markdown, icons/images, CSS,
 curves, animation and browser configuration use explicit terminal substitutions.
