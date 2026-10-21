@@ -1,4 +1,4 @@
-> Synced from [docs/HELP.md](https://github.com/reekta92/clin-rs/blob/eeb1625093fa295bad6f29396f01dc4d699555a2/docs/HELP.md). Edit the source file, not this wiki page.
+> Synced from [docs/HELP.md](https://github.com/reekta92/clin-rs/blob/45473e7b7592ba95e4648cb4b6fe2f2b1ac1d0ec/docs/HELP.md). Edit the source file, not this wiki page.
 
 # Help View
 
