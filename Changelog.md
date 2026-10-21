@@ -1,9 +1,30 @@
-> Synced from [CHANGELOG.md](https://github.com/reekta92/clin-rs/blob/45473e7b7592ba95e4648cb4b6fe2f2b1ac1d0ec/CHANGELOG.md). Edit the source file, not this wiki page.
+> Synced from [CHANGELOG.md](https://github.com/reekta92/clin-rs/blob/06622e21b35841cd700f89ffe9a5edc8a5585472/CHANGELOG.md). Edit the source file, not this wiki page.
 
 # Changelog
 
 All notable changes to clin are documented in this file.
 
+## [0.14.0-beta.2] - 2026-10-21
+
+### CI
+
+- Adopt packaged registry dependency verification
+
+### Fixed
+
+- Preserve image transmission across startup overlays (#216)
+- Use vault IDs for Canvas hosts across platforms
+- Use published engines and enforce release discipline
+- Preserve Unicode paths in upstream Cargo overrides
+
+### Testing
+
+- Create native Windows directories in isolated CLI profile
+- Construct Windows Help paths by component
+
+### Build
+
+- Track CI gates and isolated upstream adapter checks
 ## [0.14.0-beta.1] - 2026-10-19
 
 ### Added
@@ -50,6 +71,10 @@ All notable changes to clin are documented in this file.
 
 - Include the standalone modifier fix in the upstream pin
 - Pin the published independent drawing library
+
+### Release
+
+- V0.14.0-beta.1
 ## [0.14.0-beta.0] - 2026-10-18
 
 ### Added
