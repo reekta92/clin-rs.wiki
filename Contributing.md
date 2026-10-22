@@ -1,4 +1,4 @@
-> Synced from [CONTRIBUTING.md](https://github.com/reekta92/clin-rs/blob/2a72024862b2bc1a21956b380fed44a77ff2723b/CONTRIBUTING.md). Edit the source file, not this wiki page.
+> Synced from [CONTRIBUTING.md](https://github.com/reekta92/clin-rs/blob/caae6f697d434927df68157bbb04b02814357e7f/CONTRIBUTING.md). Edit the source file, not this wiki page.
 
 # Contributing to clin
 
@@ -130,4 +130,4 @@ Use the [Feature Request](https://github.com/reekta92/clin-rs/issues/new?templat
 
 ## License
 
-By contributing, you agree that your contributions will be licensed under the [GPL-3.0 License](https://github.com/reekta92/clin-rs/blob/2a72024862b2bc1a21956b380fed44a77ff2723b/LICENSE).
+By contributing, you agree that your contributions will be licensed under the [GPL-3.0 License](https://github.com/reekta92/clin-rs/blob/caae6f697d434927df68157bbb04b02814357e7f/LICENSE).

@@ -1,4 +1,4 @@
-> Synced from [docs/INDEX.md](https://github.com/reekta92/clin-rs/blob/2a72024862b2bc1a21956b380fed44a77ff2723b/docs/INDEX.md). Edit the source file, not this wiki page.
+> Synced from [docs/INDEX.md](https://github.com/reekta92/clin-rs/blob/caae6f697d434927df68157bbb04b02814357e7f/docs/INDEX.md). Edit the source file, not this wiki page.
 
 # clin-rs Documentation
 

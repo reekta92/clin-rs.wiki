@@ -1,7 +1,7 @@
-> Synced from [README.md](https://github.com/reekta92/clin-rs/blob/2a72024862b2bc1a21956b380fed44a77ff2723b/README.md). Edit the source file, not this wiki page.
+> Synced from [README.md](https://github.com/reekta92/clin-rs/blob/caae6f697d434927df68157bbb04b02814357e7f/README.md). Edit the source file, not this wiki page.
 
 <div align="center">
-<img width="256" height="256" alt="clin logo" src="https://raw.githubusercontent.com/reekta92/clin-rs/2a72024862b2bc1a21956b380fed44a77ff2723b/assets/icon.svg" />
+<img width="256" height="256" alt="clin logo" src="https://raw.githubusercontent.com/reekta92/clin-rs/caae6f697d434927df68157bbb04b02814357e7f/assets/icon.svg" />
 
 **A TUI reimagination of [Obsidian](https://obsidian.md/) — feature-packed note management in your terminal.**
 
@@ -15,7 +15,7 @@
 
 [![CI](https://github.com/reekta92/clin-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/reekta92/clin-rs/actions/workflows/ci.yml)
 [![Release](https://github.com/reekta92/clin-rs/actions/workflows/release.yml/badge.svg)](https://github.com/reekta92/clin-rs/actions/workflows/release.yml)
-[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](https://github.com/reekta92/clin-rs/blob/2a72024862b2bc1a21956b380fed44a77ff2723b/LICENSE)
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](https://github.com/reekta92/clin-rs/blob/caae6f697d434927df68157bbb04b02814357e7f/LICENSE)
 [![MSRV: 1.90.0](https://img.shields.io/badge/MSRV-1.90.0-orange.svg)](https://blog.rust-lang.org/2025/09/18/Rust-1.90.0/)
 [![GitHub release](https://img.shields.io/github/v/release/reekta92/clin-rs.svg?logo=github)](https://github.com/reekta92/clin-rs/releases)
 [![last commit](https://img.shields.io/github/last-commit/reekta92/clin-rs.svg)](https://github.com/reekta92/clin-rs/commits/main)
@@ -95,7 +95,7 @@ Open an existing Obsidian vault in `clin` to use public Markdown, Canvas and Bas
 
 ## Dependencies
 These are highly recommended for the best experience:
-- **A Nerd Font** — recommended for `icon_mode = "nerd"`. `JetBrains Mono Nerd Font` works well; see [Nerd Fonts](https://www.nerdfonts.com/font-downloads). Use `"unicode"` for single-cell text symbols with a regular monospace font, or `"none"` for text labels without decorative icons. Both portable modes also replace Powerline separators.
+- **A Nerd Font** — recommended for `icon_mode = "nerd"`. `JetBrains Mono Nerd Font` works well; see [Nerd Fonts](https://www.nerdfonts.com/font-downloads). Use `"unicode"` for single-cell text symbols with a regular monospace font, `"emoji"` for emoji icons, or `"none"` for text labels without decorative icons. These modes also replace Powerline separators.
 - **A modern terminal** — such as `kitty`, `ghostty`, `alacritty`, `foot` etc. preferably a terminal with **image protocol support**. **Note that some shortcuts might conflict with a specific terminals shortcuts** in that case you can either customize the shortcuts of the `clin` or your terminal to avoid conflicts.
 
 ---
@@ -346,7 +346,7 @@ CLI templates currently insert the literal body without variable substitution or
 | Feature | Description |
 |---|---|
 | **Templates** | TOML-based with `{date}`, `{time}`, `{weekday}` variables |
-| **Themes** | 19 built-in themes, transparent/solid backgrounds, per-color overrides, Nerd Font/Unicode/None icon modes, 13 hint-bar styles |
+| **Themes** | 19 built-in themes, transparent/solid backgrounds, per-color overrides, Nerd Font/Unicode/Emoji/None icon modes, 13 hint-bar styles |
 | **Goals** | Daily word-count and note-count goals with in-app progress bars, configurable via `[goals]` |
 | **Import** | File/CSV/JSON/URL/Clipboard → new note or append to current; PDF/DOCX/HTML via external converters |
 | **Keybinds** | Fully customizable through active-preset keybind files, with navigation-only Helix/Vim/Emacs presets (not modal body editing) |
@@ -387,7 +387,8 @@ preview_position = "right"
 show_file_size = false
 date_format = "%Y-%m-%d"
 density = "comfortable"
-default_view = "grid"
+default_view = "grid" # grid, tree, list, multi
+section_tabs = false # true: section tabs in every layout; false: section folders
 # default_sort_field = "title"
 # default_sort_order = "ascending"
 pinned_on_top = false
@@ -513,7 +514,7 @@ Contributions are welcome! See [CONTRIBUTING.md](Contributing) for guidelines.
 
 ## License
 
-Licensed under the [GNU General Public License v3.0](https://github.com/reekta92/clin-rs/blob/2a72024862b2bc1a21956b380fed44a77ff2723b/LICENSE).
+Licensed under the [GNU General Public License v3.0](https://github.com/reekta92/clin-rs/blob/caae6f697d434927df68157bbb04b02814357e7f/LICENSE).
 
 ## Credits
 
