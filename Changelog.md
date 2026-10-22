@@ -1,4 +1,4 @@
-> Synced from [CHANGELOG.md](https://github.com/reekta92/clin-rs/blob/caae6f697d434927df68157bbb04b02814357e7f/CHANGELOG.md). Edit the source file, not this wiki page.
+> Synced from [CHANGELOG.md](https://github.com/reekta92/clin-rs/blob/b77547165ab97a3b5b2ee65b02a99e0dd91f9774/CHANGELOG.md). Edit the source file, not this wiki page.
 
 # Changelog
 
@@ -25,6 +25,10 @@ All notable changes to clin are documented in this file.
 ### Build
 
 - Track CI gates and isolated upstream adapter checks
+
+### Release
+
+- V0.14.0-beta.2
 ## [0.14.0-beta.1] - 2026-10-19
 
 ### Added

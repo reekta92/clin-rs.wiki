@@ -1,4 +1,4 @@
-> Synced from [docs/GRAPH_VIEW.md](https://github.com/reekta92/clin-rs/blob/caae6f697d434927df68157bbb04b02814357e7f/docs/GRAPH_VIEW.md). Edit the source file, not this wiki page.
+> Synced from [docs/GRAPH_VIEW.md](https://github.com/reekta92/clin-rs/blob/b77547165ab97a3b5b2ee65b02a99e0dd91f9774/docs/GRAPH_VIEW.md). Edit the source file, not this wiki page.
 
 # Graph View (Graf)
 
