@@ -1,4 +1,4 @@
-> Synced from [docs/LIST_VIEW.md](https://github.com/reekta92/clin-rs/blob/24d84e1da4d9e05533f4cdbcbc53b3fe1fd3d5de/docs/LIST_VIEW.md). Edit the source file, not this wiki page.
+> Synced from [docs/LIST_VIEW.md](https://github.com/reekta92/clin-rs/blob/ae5798393c18d5bf9fc53f9c001ec5d9adcee7e2/docs/LIST_VIEW.md). Edit the source file, not this wiki page.
 
 # List View (Notes)
 

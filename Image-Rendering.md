@@ -1,4 +1,4 @@
-> Synced from [docs/IMAGE_RENDERING.md](https://github.com/reekta92/clin-rs/blob/24d84e1da4d9e05533f4cdbcbc53b3fe1fd3d5de/docs/IMAGE_RENDERING.md). Edit the source file, not this wiki page.
+> Synced from [docs/IMAGE_RENDERING.md](https://github.com/reekta92/clin-rs/blob/ae5798393c18d5bf9fc53f9c001ec5d9adcee7e2/docs/IMAGE_RENDERING.md). Edit the source file, not this wiki page.
 
 # Image Rendering
 
@@ -17,6 +17,11 @@ The image rendering pipeline consists of three layers:
 - **Background worker** (`worker.rs::spawn()`) — consumes `ImageJob { key, max_dim }`, decodes/downscales the image, and returns `Result<DecodedImage>`. It drains queued jobs after each decode; the worker has no 150 ms debounce. Call sites set decode bounds; there is no `[image] max_dimension` config key.
 
 ## Integration Points
+
+List and Editor preview attachments must use public vault-relative paths.
+Absolute paths, `..`, private vault files, and symlinks that resolve outside
+the public vault are rejected. Attachment imports apply the same rule to
+their destination and never overwrite an existing file.
 
 | Location | Usage |
 |---|---|
