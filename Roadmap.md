@@ -1,4 +1,4 @@
-> Synced from [ROADMAP.md](https://github.com/reekta92/clin-rs/blob/ae5798393c18d5bf9fc53f9c001ec5d9adcee7e2/ROADMAP.md). Edit the source file, not this wiki page.
+> Synced from [ROADMAP.md](https://github.com/reekta92/clin-rs/blob/8336da337b66c0c22cb9f713f5ceec32875ea323/ROADMAP.md). Edit the source file, not this wiki page.
 
 # Roadmap
 
