@@ -1,8 +1,21 @@
-> Synced from [CHANGELOG.md](https://github.com/reekta92/clin-rs/blob/b77547165ab97a3b5b2ee65b02a99e0dd91f9774/CHANGELOG.md). Edit the source file, not this wiki page.
+> Synced from [CHANGELOG.md](https://github.com/reekta92/clin-rs/blob/24d84e1da4d9e05533f4cdbcbc53b3fe1fd3d5de/CHANGELOG.md). Edit the source file, not this wiki page.
 
 # Changelog
 
 All notable changes to clin are documented in this file.
+
+## [Unreleased]
+
+### Added
+
+- Add Calendar view with month/week/day/agenda, clickable Notes calendar widget, palette commands, note scheduling and inline date/event references (#147).
+- Add iCalendar import/export and manual CalDAV discovery/sync with ETag protection and retained conflicts.
+- Preserve the note-activity heatmap as the `activity` widget.
+- Support `hjkl` calendar movement, `J/K` event selection, and `L` note linking.
+
+### Changed
+
+- Render one shared footer in every view, including Calendar, Setup, and Zen mode, with common hint styles and statusline templates. New views receive the footer through the host renderer.
 
 ## [0.14.0-beta.2] - 2026-10-21
 

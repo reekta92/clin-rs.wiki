@@ -1,7 +1,7 @@
-> Synced from [README.md](https://github.com/reekta92/clin-rs/blob/b77547165ab97a3b5b2ee65b02a99e0dd91f9774/README.md). Edit the source file, not this wiki page.
+> Synced from [README.md](https://github.com/reekta92/clin-rs/blob/24d84e1da4d9e05533f4cdbcbc53b3fe1fd3d5de/README.md). Edit the source file, not this wiki page.
 
 <div align="center">
-<img width="256" height="256" alt="clin logo" src="https://raw.githubusercontent.com/reekta92/clin-rs/b77547165ab97a3b5b2ee65b02a99e0dd91f9774/assets/icon.svg" />
+<img width="256" height="256" alt="clin logo" src="https://raw.githubusercontent.com/reekta92/clin-rs/24d84e1da4d9e05533f4cdbcbc53b3fe1fd3d5de/assets/icon.svg" />
 
 **A TUI reimagination of [Obsidian](https://obsidian.md/) — feature-packed note management in your terminal.**
 
@@ -15,7 +15,7 @@
 
 [![CI](https://github.com/reekta92/clin-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/reekta92/clin-rs/actions/workflows/ci.yml)
 [![Release](https://github.com/reekta92/clin-rs/actions/workflows/release.yml/badge.svg)](https://github.com/reekta92/clin-rs/actions/workflows/release.yml)
-[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](https://github.com/reekta92/clin-rs/blob/b77547165ab97a3b5b2ee65b02a99e0dd91f9774/LICENSE)
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](https://github.com/reekta92/clin-rs/blob/24d84e1da4d9e05533f4cdbcbc53b3fe1fd3d5de/LICENSE)
 [![MSRV: 1.90.0](https://img.shields.io/badge/MSRV-1.90.0-orange.svg)](https://blog.rust-lang.org/2025/09/18/Rust-1.90.0/)
 [![GitHub release](https://img.shields.io/github/v/release/reekta92/clin-rs.svg?logo=github)](https://github.com/reekta92/clin-rs/releases)
 [![last commit](https://img.shields.io/github/last-commit/reekta92/clin-rs.svg)](https://github.com/reekta92/clin-rs/commits/main)
@@ -72,6 +72,7 @@ Open an existing Obsidian vault in `clin` to use public Markdown, Canvas and Bas
 
 ## Highlights
 
+- **Calendar view** — month/week/day/agenda, note scheduling and inline date/event references, iCalendar import/export, and manual CalDAV sync with conflict handling. See [Calendar](Calendar).
 - **Notes view** — folder tree with recursive folder counts in the header, tags, markdown preview pane (built-in renderer), search, filter, sort, pin, multi-select, `inline_info` toggle to control metadata rendering, trash management, file management (copy, paste, delete, rename, move), customizable bottom strip with activity heatmap, goals, and widget previews; auto-refresh on external file changes; show-info popup with word/char/header metrics.
 - **Editor view** — title/body editing with optional Markdown preview, built-in find popup, soft-wrap toggle, sidebars with wikilink previews, mouse support, line numbers, undo/redo, editor context menu, external editor integration, insert-date action. See [EDITOR.md](Editor).
 - **Graph view** — fully integrated force-directed graph visualization of your note corpus. Edges from `[[wikilinks]]`. Physics simulation, minimap, legend, search, configurable colors and layout. See [GRAPH_VIEW.md](Graph-View).
@@ -480,6 +481,7 @@ Browse the [GitHub Wiki](https://github.com/reekta92/clin-rs/wiki) for all proje
 - [Configuration Reference](Configuration-Reference) — all config.toml and preset keybind-file options
 - [Keybind Presets](Keybind-Presets) — Helix, Vim, and Emacs presets and sequence syntax
 - [Graph View](Graph-View) — force-directed graph visualization
+- [Calendar](Calendar) — scheduling, linked notes, iCalendar, and CalDAV setup
 - [Canvas](Canvas) — Obsidian-compatible canvas view
 
 - [Draw](Draw) — freehand drawing canvas
@@ -514,7 +516,7 @@ Contributions are welcome! See [CONTRIBUTING.md](Contributing) for guidelines.
 
 ## License
 
-Licensed under the [GNU General Public License v3.0](https://github.com/reekta92/clin-rs/blob/b77547165ab97a3b5b2ee65b02a99e0dd91f9774/LICENSE).
+Licensed under the [GNU General Public License v3.0](https://github.com/reekta92/clin-rs/blob/24d84e1da4d9e05533f4cdbcbc53b3fe1fd3d5de/LICENSE).
 
 ## Credits
 

@@ -1,4 +1,4 @@
-> Synced from [docs/INDEX.md](https://github.com/reekta92/clin-rs/blob/b77547165ab97a3b5b2ee65b02a99e0dd91f9774/docs/INDEX.md). Edit the source file, not this wiki page.
+> Synced from [docs/INDEX.md](https://github.com/reekta92/clin-rs/blob/24d84e1da4d9e05533f4cdbcbc53b3fe1fd3d5de/docs/INDEX.md). Edit the source file, not this wiki page.
 
 # clin-rs Documentation
 
@@ -23,6 +23,7 @@ For installation, quickstart, and general project info, see the [README.md](Over
 - [BASES_ACCEPTANCE.md](Bases-Acceptance) — Native audit, release measurements and manual checks
 - [LIST_VIEW.md](List-View) — Notes list view: Grid/Tree layout, note format chooser, preview pane
 - [GRAPH_VIEW.md](Graph-View) — Force-directed graph view (graf): node/edge construction, physics simulation, rendering, interaction, viewport, search
+- [CALENDAR.md](Calendar) — Month/week/day/agenda, scheduling, note references, iCalendar and CalDAV
 - [CANVAS.md](Canvas) — Obsidian-compatible canvas view (pinstar): `.canvas` JSON schema, node types, interaction model, key types
 - [DRAW.md](Draw) — Freehand drawing canvas: `.draw` format, tool set, shape types, interaction
 - [OUTLINE.md](Outline) — Outline view: nested outline parsing, collapsible subtrees, jump-to-section editor navigation
@@ -56,6 +57,7 @@ docs/
 ├── LIST_VIEW.md          Notes list view
 ├── GRAPH_VIEW.md         Force-directed graph
 ├── HELP.md               Help: 3-pane, 8 tabs, keybind index, tips, popup accordion
+├── CALENDAR.md          Calendar, iCalendar and CalDAV
 ├── CANVAS.md             Obsidian-compatible canvas
 ├── DRAW.md               Freehand drawing
 ├── OUTLINE.md             Outline

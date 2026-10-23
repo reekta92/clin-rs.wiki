@@ -1,4 +1,4 @@
-> Synced from [docs/THEME_SYSTEM.md](https://github.com/reekta92/clin-rs/blob/b77547165ab97a3b5b2ee65b02a99e0dd91f9774/docs/THEME_SYSTEM.md). Edit the source file, not this wiki page.
+> Synced from [docs/THEME_SYSTEM.md](https://github.com/reekta92/clin-rs/blob/24d84e1da4d9e05533f4cdbcbc53b3fe1fd3d5de/docs/THEME_SYSTEM.md). Edit the source file, not this wiki page.
 
 # Theme System
 
@@ -58,7 +58,7 @@ appends custom theme names found in the themes directory. A custom override of a
 built-in name appears once, labeled custom. The palette keeps the custom/built-in
 label visible for the current theme too. Selecting a custom name applies it immediately.
 
-Three sample themes are included in [`examples/themes/`](https://github.com/reekta92/clin-rs/tree/b77547165ab97a3b5b2ee65b02a99e0dd91f9774/examples/themes):
+Three sample themes are included in [`examples/themes/`](https://github.com/reekta92/clin-rs/tree/24d84e1da4d9e05533f4cdbcbc53b3fe1fd3d5de/examples/themes):
 `test_aurora` (cool dark), `test_ember` (warm dark), and `test_paper` (light).
 Copy their TOML files into `themes/` beside your active `config.toml`, then reopen
 the switcher. Turn Background On with Alt+B to see each sample's background.

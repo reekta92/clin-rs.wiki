@@ -12,6 +12,7 @@
 - [Architecture](Architecture)
 - [Bases](Bases)
 - [Bases Acceptance](Bases-Acceptance)
+- [Calendar](Calendar)
 - [Canvas](Canvas)
 - [Command Palette](Command-Palette)
 - [Configuration Reference](Configuration-Reference)

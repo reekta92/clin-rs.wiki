@@ -1,4 +1,4 @@
-> Synced from [ROADMAP.md](https://github.com/reekta92/clin-rs/blob/b77547165ab97a3b5b2ee65b02a99e0dd91f9774/ROADMAP.md). Edit the source file, not this wiki page.
+> Synced from [ROADMAP.md](https://github.com/reekta92/clin-rs/blob/24d84e1da4d9e05533f4cdbcbc53b3fe1fd3d5de/ROADMAP.md). Edit the source file, not this wiki page.
 
 # Roadmap
 
@@ -133,8 +133,8 @@ Make the `clin-rs` project a modular platform that only provides main functional
 - [ ] **To-do view** — a new view for specifically managing to-dos
 - [ ] **Scrum table support** — support for creating interactive scrum tables like to-do, doing, done etc.
 - [ ] **Tasks** — longterm to-dos basically, can remind the user with a notification
-- [ ] **Interactive calendar** — for managing tasks/assigning tasks to dates
-- [ ] **Integration** — allow for integration and sync for third party calendar apps or system calendar app
+- [x] **Interactive calendar** — month/week/day/agenda with scheduled events and linked notes; see [Calendar](Calendar)
+- [x] **Calendar integration** — iCalendar import/export and manual CalDAV synchronization
 
 #### Project Management View
 - [ ] **Project management view** — a new view that specifically focuses on managing project documentation files/wikis.

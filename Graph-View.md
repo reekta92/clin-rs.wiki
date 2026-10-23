@@ -1,4 +1,4 @@
-> Synced from [docs/GRAPH_VIEW.md](https://github.com/reekta92/clin-rs/blob/b77547165ab97a3b5b2ee65b02a99e0dd91f9774/docs/GRAPH_VIEW.md). Edit the source file, not this wiki page.
+> Synced from [docs/GRAPH_VIEW.md](https://github.com/reekta92/clin-rs/blob/24d84e1da4d9e05533f4cdbcbc53b3fe1fd3d5de/docs/GRAPH_VIEW.md). Edit the source file, not this wiki page.
 
 # Graph View (Graf)
 
@@ -145,7 +145,7 @@ The Graph view supports a preview pane identically to the List view. When enable
 | `Shift+L` | Toggle legend |
 | `Shift+G` | Toggle grid |
 | `Shift+P` | Toggle preview pane |
-| `Shift+S` | Toggle status bar |
+| `Shift+S` | Toggle Graph shortcuts |
 | `r` | Refresh simulation |
 | `Ctrl+R` | Reload config |
 | `?` / `F1` | Help |

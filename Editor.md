@@ -1,4 +1,4 @@
-> Synced from [docs/EDITOR.md](https://github.com/reekta92/clin-rs/blob/b77547165ab97a3b5b2ee65b02a99e0dd91f9774/docs/EDITOR.md). Edit the source file, not this wiki page.
+> Synced from [docs/EDITOR.md](https://github.com/reekta92/clin-rs/blob/24d84e1da4d9e05533f4cdbcbc53b3fe1fd3d5de/docs/EDITOR.md). Edit the source file, not this wiki page.
 
 # Editor View
 
@@ -115,13 +115,12 @@ A custom find popup replaces the legacy textarea search. State is stored in the 
 
 ## Zen Mode
 
-`F8` (edit view, remappable) toggles zen mode: the footer hint bar is hidden,
-the header bar is hidden except while the title field is focused (`Ctrl+t` to
+`F8` (edit view, remappable) toggles zen mode: the header bar is hidden except while the title field is focused (`Ctrl+t` to
 cycle focus) or a transient status (clipboard notices, autosave errors) is
 active, and the editor content is padded from the left and right edges.
 `EditorConfig.zen_padding_percent` (default `15`) sets the padding as a
 percent of the terminal width per side, clamped to 45. Overlays, popups, and
-message toasts stay visible. Zen mode is per-session; it resets on restart.
+message toasts and the shared footer stay visible. Zen mode is per-session; it resets on restart.
 
 By default, line numbers and the scrollbar are also hidden while in zen mode.
 These can be restored by setting `zen_hide_line_numbers = false` and 
