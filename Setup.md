@@ -1,4 +1,4 @@
-> Synced from [docs/SETUP.md](https://github.com/reekta92/clin-rs/blob/4750af3b6ff7bfa12b6e071a18215afe20900850/docs/SETUP.md). Edit the source file, not this wiki page.
+> Synced from [docs/SETUP.md](https://github.com/reekta92/clin-rs/blob/a4c9a2eb30674c5e14acc08b3ff10447a9a38b70/docs/SETUP.md). Edit the source file, not this wiki page.
 
 # Setup Wizard
 

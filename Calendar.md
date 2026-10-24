@@ -1,4 +1,4 @@
-> Synced from [docs/CALENDAR.md](https://github.com/reekta92/clin-rs/blob/4750af3b6ff7bfa12b6e071a18215afe20900850/docs/CALENDAR.md). Edit the source file, not this wiki page.
+> Synced from [docs/CALENDAR.md](https://github.com/reekta92/clin-rs/blob/a4c9a2eb30674c5e14acc08b3ff10447a9a38b70/docs/CALENDAR.md). Edit the source file, not this wiki page.
 
 # Calendar
 
@@ -96,7 +96,7 @@ Per-vault data lives in `.clin/calendar.json`, including cached remote content, 
 
 ## Local protocol verification
 
-The committed [Postman simulation](https://github.com/reekta92/clin-rs/blob/4750af3b6ff7bfa12b6e071a18215afe20900850/postman/simulations/calendar.sim.yaml) models RFC 4791 discovery, calendar-query, conditional writes, conflicts, and outages. It uses local state and requires no provider credentials or Postman workspace publication.
+The committed [Postman simulation](https://github.com/reekta92/clin-rs/blob/a4c9a2eb30674c5e14acc08b3ff10447a9a38b70/postman/simulations/calendar.sim.yaml) models RFC 4791 discovery, calendar-query, conditional writes, conflicts, and outages. It uses local state and requires no provider credentials or Postman workspace publication.
 
 ```sh
 postman simulation run postman/simulations/calendar.sim.yaml --port 49147 --no-history
