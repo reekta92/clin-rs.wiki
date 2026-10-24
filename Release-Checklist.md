@@ -1,4 +1,4 @@
-> Synced from [docs/RELEASE_CHECKLIST.md](https://github.com/reekta92/clin-rs/blob/8336da337b66c0c22cb9f713f5ceec32875ea323/docs/RELEASE_CHECKLIST.md). Edit the source file, not this wiki page.
+> Synced from [docs/RELEASE_CHECKLIST.md](https://github.com/reekta92/clin-rs/blob/4750af3b6ff7bfa12b6e071a18215afe20900850/docs/RELEASE_CHECKLIST.md). Edit the source file, not this wiki page.
 
 # Release acceptance
 
