@@ -1,4 +1,4 @@
-> Synced from [docs/COMMAND_PALETTE.md](https://github.com/reekta92/clin-rs/blob/a4c9a2eb30674c5e14acc08b3ff10447a9a38b70/docs/COMMAND_PALETTE.md). Edit the source file, not this wiki page.
+> Synced from [docs/COMMAND_PALETTE.md](https://github.com/reekta92/clin-rs/blob/5333c39a45a3b9263e12556e4292f903be49b586/docs/COMMAND_PALETTE.md). Edit the source file, not this wiki page.
 
 # Command Palette
 

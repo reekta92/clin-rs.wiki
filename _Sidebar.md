@@ -27,6 +27,7 @@
 - [Keybind Presets](Keybind-Presets)
 - [List View](List-View)
 - [Outline](Outline)
+- [Performance](Performance)
 - [Release Checklist](Release-Checklist)
 - [Setup](Setup)
 - [Subnotes](Subnotes)

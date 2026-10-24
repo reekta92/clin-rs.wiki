@@ -1,4 +1,4 @@
-> Synced from [docs/DEPENDENCY_PATCHES.md](https://github.com/reekta92/clin-rs/blob/a4c9a2eb30674c5e14acc08b3ff10447a9a38b70/docs/DEPENDENCY_PATCHES.md). Edit the source file, not this wiki page.
+> Synced from [docs/DEPENDENCY_PATCHES.md](https://github.com/reekta92/clin-rs/blob/5333c39a45a3b9263e12556e4292f903be49b586/docs/DEPENDENCY_PATCHES.md). Edit the source file, not this wiki page.
 
 # Dependency compatibility
 
