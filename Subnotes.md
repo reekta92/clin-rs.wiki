@@ -1,4 +1,4 @@
-> Synced from [docs/SUBNOTES.md](https://github.com/reekta92/clin-rs/blob/5333c39a45a3b9263e12556e4292f903be49b586/docs/SUBNOTES.md). Edit the source file, not this wiki page.
+> Synced from [docs/SUBNOTES.md](https://github.com/reekta92/clin-rs/blob/2eefda521277b82f527b47b8b74cb21bc81f5e13/docs/SUBNOTES.md). Edit the source file, not this wiki page.
 
 # Subnotes
 
