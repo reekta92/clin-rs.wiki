@@ -1,4 +1,4 @@
-> Synced from [docs/DEVELOPMENT.md](https://github.com/reekta92/clin-rs/blob/ef3382b9e24aab69fad488ab8ecdbfbd820ee038/docs/DEVELOPMENT.md). Edit the source file, not this wiki page.
+> Synced from [docs/DEVELOPMENT.md](https://github.com/reekta92/clin-rs/blob/c1b50226ef9c2bd395c5314745343a8d3567f552/docs/DEVELOPMENT.md). Edit the source file, not this wiki page.
 
 # Development across the Clin repositories
 

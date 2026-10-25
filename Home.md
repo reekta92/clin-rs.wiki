@@ -44,4 +44,6 @@ Pages are generated from `main`. To change documentation, edit the source file l
 - [Agents](Agents)
 - [Changelog](Changelog)
 - [Contributing](Contributing)
+- [Popup Design Audit](Popup-Design-Audit)
+- [Popup Implementation Report](Popup-Implementation-Report)
 - [Roadmap](Roadmap)
