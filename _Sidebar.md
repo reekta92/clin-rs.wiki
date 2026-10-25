@@ -37,6 +37,7 @@
 
 ## Project
 
+- [Agents](Agents)
 - [Changelog](Changelog)
 - [Contributing](Contributing)
 - [Roadmap](Roadmap)

@@ -41,6 +41,7 @@ Pages are generated from `main`. To change documentation, edit the source file l
 
 ## Project
 
+- [Agents](Agents)
 - [Changelog](Changelog)
 - [Contributing](Contributing)
 - [Roadmap](Roadmap)
