@@ -1,10 +1,10 @@
-> Synced from [docs/SUBNOTES.md](https://github.com/reekta92/clin-rs/blob/c1b50226ef9c2bd395c5314745343a8d3567f552/docs/SUBNOTES.md). Edit the source file, not this wiki page.
+> Synced from [docs/SUBNOTES.md](https://github.com/reekta92/clin-rs/blob/022d0d92efd2486f65a2f6ad9d15834f20ad6d35/docs/SUBNOTES.md). Edit the source file, not this wiki page.
 
 # Subnotes
 
 ## Overview
 
-Subnotes are virtual notes attached to a physical parent note. Subnotes under plaintext parents remain supported. Legacy encrypted subnotes are retained but cannot be read or changed here; use the previous release to recover them first. They are browsable via a grid tab and a virtual tree folder in the notes list, with a radial braille graph and a manager popup.
+Subnotes are virtual notes attached to a physical parent note. Subnotes under plaintext parents remain supported. Legacy encrypted subnotes are retained but cannot be read or changed here; use the previous release to recover them first. They are browsable via the Subnotes section (a tab or virtual folder, depending on `list.section_tabs`) in the notes list, with a radial braille graph and a manager popup.
 
 **Source:** `src/storage.rs` (storage layer), `src/popups.rs` (popup state), `src/ui/popups.rs` (popup rendering), `src/events/mod.rs` (popup input), `src/ui/list_view.rs` (grid tab + radial graph), `src/app/loading.rs` (virtual folder)
 

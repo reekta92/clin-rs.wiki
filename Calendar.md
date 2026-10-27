@@ -1,4 +1,4 @@
-> Synced from [docs/CALENDAR.md](https://github.com/reekta92/clin-rs/blob/c1b50226ef9c2bd395c5314745343a8d3567f552/docs/CALENDAR.md). Edit the source file, not this wiki page.
+> Synced from [docs/CALENDAR.md](https://github.com/reekta92/clin-rs/blob/022d0d92efd2486f65a2f6ad9d15834f20ad6d35/docs/CALENDAR.md). Edit the source file, not this wiki page.
 
 # Calendar
 
@@ -60,7 +60,7 @@ Use the editor's **Open Link Preview** binding (`Alt+l` by default) with the cur
 | `s`, `r` | Sync CalDAV / reload from disk |
 | `c` | Resolve a sync conflict |
 | `?`, `F1` | Calendar help |
-| `Esc`, `q` | Return to Notes |
+| `Esc`, `q` | Return to the calling view (normally Notes) |
 
 View tabs and dates also accept clicks. Scroll selects events; in Day it scrolls hours. The command palette offers **Calendar: New Event**, **Calendar: Import iCalendar**, **Calendar: Export iCalendar**, and **Calendar: Sync CalDAV** while Calendar is active. Forms and confirmations retain keyboard ownership.
 
@@ -96,7 +96,7 @@ Per-vault data lives in `.clin/calendar.json`, including cached remote content, 
 
 ## Local protocol verification
 
-The committed [Postman simulation](https://github.com/reekta92/clin-rs/blob/c1b50226ef9c2bd395c5314745343a8d3567f552/postman/simulations/calendar.sim.yaml) models RFC 4791 discovery, calendar-query, conditional writes, conflicts, and outages. It uses local state and requires no provider credentials or Postman workspace publication.
+The committed [Postman simulation](https://github.com/reekta92/clin-rs/blob/022d0d92efd2486f65a2f6ad9d15834f20ad6d35/postman/simulations/calendar.sim.yaml) models RFC 4791 discovery, calendar-query, conditional writes, conflicts, and outages. It uses local state and requires no provider credentials or Postman workspace publication.
 
 ```sh
 postman simulation run postman/simulations/calendar.sim.yaml --port 49147 --no-history

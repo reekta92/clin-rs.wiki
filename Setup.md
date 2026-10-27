@@ -1,4 +1,4 @@
-> Synced from [docs/SETUP.md](https://github.com/reekta92/clin-rs/blob/c1b50226ef9c2bd395c5314745343a8d3567f552/docs/SETUP.md). Edit the source file, not this wiki page.
+> Synced from [docs/SETUP.md](https://github.com/reekta92/clin-rs/blob/022d0d92efd2486f65a2f6ad9d15834f20ad6d35/docs/SETUP.md). Edit the source file, not this wiki page.
 
 # Setup Wizard
 
@@ -27,7 +27,7 @@ The screen is centered both horizontally and vertically. The left column contain
 
 ```
 ┌─────────────────────────────────────────────┬──────────────────────────────────┐
-│             CLIN ASCII logo (6 rows)         │                                  │
+│             CLIN ASCII logo (5 rows)         │                                  │
 │                                              │         Live Markdown            │
 │  [Vault]           Current vault   [select]  │
 │  [Theme]           Tokyo Night     [next]    │         Preview Pane             │
@@ -60,8 +60,8 @@ The screen is centered both horizontally and vertically. The left column contain
 | Theme | `[Theme]` | Built-in and custom themes |
 | Background | `[Background]` | Transparent / Solid |
 | Hint bar | `[Hint bar]` | Hint bar styles |
-| Icons | `[Icons]` | Nerd / Unicode / None |
-| Layout | `[Layout]` | Notes view Grid / Tree |
+| Icons | `[Icons]` | Nerd / Unicode / None / Emoji |
+| Layout | `[Layout]` | Notes view Grid / Tree / List / Multi |
 | Features | `[Features]` | Default / Expanded / Minimal / Custom feature toggles |
 | Keybinds | `[Keybinds]` | Default / Helix / Vim / Emacs (navigation only) |
 ---
