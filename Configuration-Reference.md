@@ -1,4 +1,4 @@
-> Synced from [docs/CONFIG_REFERENCE.md](https://github.com/reekta92/clin-rs/blob/022d0d92efd2486f65a2f6ad9d15834f20ad6d35/docs/CONFIG_REFERENCE.md). Edit the source file, not this wiki page.
+> Synced from [docs/CONFIG_REFERENCE.md](https://github.com/reekta92/clin-rs/blob/9ee11bee7e3503662017c221475a21e4fa3f3443/docs/CONFIG_REFERENCE.md). Edit the source file, not this wiki page.
 
 # Configuration Reference
 
