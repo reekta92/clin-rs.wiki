@@ -1,4 +1,4 @@
-> Synced from [AGENTS.md](https://github.com/reekta92/clin-rs/blob/fb4c803147a0a7b777f2e0d0dff061639bcebd77/AGENTS.md). Edit the source file, not this wiki page.
+> Synced from [AGENTS.md](https://github.com/reekta92/clin-rs/blob/d39155c7186dca2ba595d0d9c9e7b8024d219e6b/AGENTS.md). Edit the source file, not this wiki page.
 
 # Repository Guidelines
 

@@ -1,9 +1,43 @@
-> Synced from [CHANGELOG.md](https://github.com/reekta92/clin-rs/blob/fb4c803147a0a7b777f2e0d0dff061639bcebd77/CHANGELOG.md). Edit the source file, not this wiki page.
+> Synced from [CHANGELOG.md](https://github.com/reekta92/clin-rs/blob/d39155c7186dca2ba595d0d9c9e7b8024d219e6b/CHANGELOG.md). Edit the source file, not this wiki page.
 
 # Changelog
 
 All notable changes to clin are documented in this file.
 
+## [0.14.0-rc.2] - 2026-10-28
+
+### Added
+
+- Distinguish the task widget todo.txt file (#241)
+- Color actions and active tabs by category (#237)
+- Calendar visual improvements (#231)
+
+### Changed
+
+- Reuse parsers and add optional article clipping (#228)
+
+### Documentation
+
+- Audit documentation against current code and remove session reports (#240)
+- Added AGENTS.md file to guide LLM generated contributions (#232)
+
+### Fixed
+
+- Show property badges without icons (#242)
+- Stop idle-view hangs and speed up test execution (#243)
+- Prevent hidden lines between pages (#235) (#239)
+- Address cleanup14 audit findings (#236)
+- Make popups consistent and fix vault switching (#234)
+- Macos fix for new perf tests (#233)
+
+### Performance
+
+- Enable bounded parallel tests and lighter debug info (#244)
+- Reduce idle rendering and bound background work (#230)
+
+### Build
+
+- Bump lru from 0.18.5 to 0.19.0 (#226)
 ## [0.14.0-rc.1] - 2026-10-24
 
 ### Fixed
@@ -15,6 +49,10 @@ All notable changes to clin are documented in this file.
 
 - Bump base64 from 0.22.1 to 0.23.1 (#224)
 - Reduce duplicate and unused dependencies (#222)
+
+### Release
+
+- V0.14.0-rc.1
 ## [0.14.0-rc.0] - 2026-10-22
 
 ### Release
