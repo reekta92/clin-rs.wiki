@@ -1,4 +1,4 @@
-> Synced from [CONTRIBUTING.md](https://github.com/reekta92/clin-rs/blob/d39155c7186dca2ba595d0d9c9e7b8024d219e6b/CONTRIBUTING.md). Edit the source file, not this wiki page.
+> Synced from [CONTRIBUTING.md](https://github.com/reekta92/clin-rs/blob/180dcc14081b69fe0d41275cc81bfd53f03f7b4c/CONTRIBUTING.md). Edit the source file, not this wiki page.
 
 # Contributing to clin
 
@@ -59,6 +59,20 @@ archives so the AUR package can install the same desktop launcher and icons.
 - **Commits**: Use Conventional Commits (`docs:`, `fix:`, `feat:`, etc.); the generated changelog filters other messages. Do not hand-edit `CHANGELOG.md` or bump `Cargo.toml` for releases. The changelog is historical release data; current behavior belongs in the guides.
 - **Architecture**: See [docs/ARCHITECTURE.md](Architecture) for the system overview
 - **Configuration reference**: See [docs/CONFIG_REFERENCE.md](Configuration-Reference)
+
+### Nix packaging
+
+The flake supports `x86_64-linux`, `aarch64-linux`, and `aarch64-darwin`.
+Run `nix flake check --all-systems --no-build` to evaluate every package and
+development shell, then `nix flake check` to build and check the native package.
+`nix develop` provides the Rust tools and the package's native dependencies.
+The Nix workflow runs these checks on native Linux and macOS runners.
+
+`nix/package.nix` vendors the committed `Cargo.lock`. When changing a Git
+dependency's revision or version, update its `cargoLock.outputHashes` entry
+and rebuild with Nix. Keep `flake.lock` committed; normal builds must use its
+pinned nixpkgs revision. Package checks verify the installed command, version,
+desktop launcher, and icons; the standard Rust CI runs the application tests.
 
 ### Checking upstream libraries
 
@@ -135,4 +149,4 @@ Open a [feature request](https://github.com/reekta92/clin-rs/issues/new) describ
 
 ## License
 
-By contributing, you agree that your contributions will be licensed under the [GPL-3.0 License](https://github.com/reekta92/clin-rs/blob/d39155c7186dca2ba595d0d9c9e7b8024d219e6b/LICENSE).
+By contributing, you agree that your contributions will be licensed under the [GPL-3.0 License](https://github.com/reekta92/clin-rs/blob/180dcc14081b69fe0d41275cc81bfd53f03f7b4c/LICENSE).
