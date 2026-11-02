@@ -1,4 +1,4 @@
-> Synced from [CONTRIBUTING.md](https://github.com/reekta92/clin-rs/blob/07610be3a38a19ef89cfd7246f4f28c8a4a2a337/CONTRIBUTING.md). Edit the source file, not this wiki page.
+> Synced from [CONTRIBUTING.md](https://github.com/reekta92/clin-rs/blob/7478ff4f55a758cfa5c3747eb8e9c7e1335153cb/CONTRIBUTING.md). Edit the source file, not this wiki page.
 
 # Contributing to clin
 
@@ -73,6 +73,14 @@ dependency's revision or version, update its `cargoLock.outputHashes` entry
 and rebuild with Nix. Keep `flake.lock` committed; normal builds must use its
 pinned nixpkgs revision. Package checks verify the installed command, version,
 desktop launcher, and icons; the standard Rust CI runs the application tests.
+
+Source overrides through `.overrideAttrs` use the replacement source's
+`Cargo.lock`, including sources filtered with `lib.cleanSource` or
+`lib.fileset.toSource`. Set `version` separately when targeting a different release.
+If Git dependency hashes change, replace `cargoDeps` using
+`rustPlatform.importCargoLock` with the replacement lockfile and hashes;
+`cargoLock` is already consumed by the builder before `.overrideAttrs` runs.
+Flake checks also test lockfile selection and dependency overrides.
 
 ### Checking upstream libraries
 
@@ -149,4 +157,4 @@ Open a [feature request](https://github.com/reekta92/clin-rs/issues/new) describ
 
 ## License
 
-By contributing, you agree that your contributions will be licensed under the [GPL-3.0 License](https://github.com/reekta92/clin-rs/blob/07610be3a38a19ef89cfd7246f4f28c8a4a2a337/LICENSE).
+By contributing, you agree that your contributions will be licensed under the [GPL-3.0 License](https://github.com/reekta92/clin-rs/blob/7478ff4f55a758cfa5c3747eb8e9c7e1335153cb/LICENSE).

@@ -1,7 +1,7 @@
-> Synced from [README.md](https://github.com/reekta92/clin-rs/blob/07610be3a38a19ef89cfd7246f4f28c8a4a2a337/README.md). Edit the source file, not this wiki page.
+> Synced from [README.md](https://github.com/reekta92/clin-rs/blob/7478ff4f55a758cfa5c3747eb8e9c7e1335153cb/README.md). Edit the source file, not this wiki page.
 
 <div align="center">
-<img width="256" height="256" alt="clin logo" src="https://raw.githubusercontent.com/reekta92/clin-rs/07610be3a38a19ef89cfd7246f4f28c8a4a2a337/assets/icon.svg" />
+<img width="256" height="256" alt="clin logo" src="https://raw.githubusercontent.com/reekta92/clin-rs/7478ff4f55a758cfa5c3747eb8e9c7e1335153cb/assets/icon.svg" />
 
 **A TUI reimagination of [Obsidian](https://obsidian.md/) — feature-packed note management in your terminal.**
 
@@ -15,7 +15,7 @@
 
 [![CI](https://github.com/reekta92/clin-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/reekta92/clin-rs/actions/workflows/ci.yml)
 [![Release](https://github.com/reekta92/clin-rs/actions/workflows/release.yml/badge.svg)](https://github.com/reekta92/clin-rs/actions/workflows/release.yml)
-[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](https://github.com/reekta92/clin-rs/blob/07610be3a38a19ef89cfd7246f4f28c8a4a2a337/LICENSE)
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](https://github.com/reekta92/clin-rs/blob/7478ff4f55a758cfa5c3747eb8e9c7e1335153cb/LICENSE)
 [![MSRV: 1.90.0](https://img.shields.io/badge/MSRV-1.90.0-orange.svg)](https://blog.rust-lang.org/2025/09/18/Rust-1.90.0/)
 [![GitHub release](https://img.shields.io/github/v/release/reekta92/clin-rs.svg?logo=github)](https://github.com/reekta92/clin-rs/releases)
 [![last commit](https://img.shields.io/github/last-commit/reekta92/clin-rs.svg)](https://github.com/reekta92/clin-rs/commits/main)
@@ -532,7 +532,7 @@ Contributions are welcome! See [CONTRIBUTING.md](Contributing) for guidelines.
 
 ## License
 
-Licensed under the [GNU General Public License v3.0](https://github.com/reekta92/clin-rs/blob/07610be3a38a19ef89cfd7246f4f28c8a4a2a337/LICENSE).
+Licensed under the [GNU General Public License v3.0](https://github.com/reekta92/clin-rs/blob/7478ff4f55a758cfa5c3747eb8e9c7e1335153cb/LICENSE).
 
 ## Credits
 

@@ -1,4 +1,4 @@
-> Synced from [docs/KEYBIND_PRESETS.md](https://github.com/reekta92/clin-rs/blob/07610be3a38a19ef89cfd7246f4f28c8a4a2a337/docs/KEYBIND_PRESETS.md). Edit the source file, not this wiki page.
+> Synced from [docs/KEYBIND_PRESETS.md](https://github.com/reekta92/clin-rs/blob/7478ff4f55a758cfa5c3747eb8e9c7e1335153cb/docs/KEYBIND_PRESETS.md). Edit the source file, not this wiki page.
 
 # Keybind Presets
 
