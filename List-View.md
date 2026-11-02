@@ -1,4 +1,4 @@
-> Synced from [docs/LIST_VIEW.md](https://github.com/reekta92/clin-rs/blob/180dcc14081b69fe0d41275cc81bfd53f03f7b4c/docs/LIST_VIEW.md). Edit the source file, not this wiki page.
+> Synced from [docs/LIST_VIEW.md](https://github.com/reekta92/clin-rs/blob/07610be3a38a19ef89cfd7246f4f28c8a4a2a337/docs/LIST_VIEW.md). Edit the source file, not this wiki page.
 
 # List View (Notes)
 
@@ -42,7 +42,7 @@ feature settings control Smart and Subnotes availability.
 ## Previews and Rendering
 
 The List view features a configurable preview pane that renders the contents of the selected note:
-- **Markdown**: Renders formatted text, lists, code blocks, and read-only terminal-native Mermaid flowcharts. Invalid/oversized diagrams retain source with a diagnostic; terminal substitutions are explicit. See [Mermaid previews](Editor#mermaid-flowchart-previews).
+- **Markdown**: Renders formatted text, lists, code blocks, and read-only terminal-native Mermaid flowchart, sequence, ER and state diagrams. Invalid/unsupported/oversized diagrams retain source with a diagnostic; terminal substitutions are explicit. See [Mermaid previews](Editor#mermaid-previews).
 - **Canvas Snapshots**: Shows a static preview of `.canvas` files.
 - **Draw Snapshots**: Shows a static preview of `.draw` files.
 - **Images**: Shows supported image files through terminal graphics when `[features] images` is enabled.

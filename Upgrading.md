@@ -1,4 +1,4 @@
-> Synced from [docs/UPGRADING.md](https://github.com/reekta92/clin-rs/blob/180dcc14081b69fe0d41275cc81bfd53f03f7b4c/docs/UPGRADING.md). Edit the source file, not this wiki page.
+> Synced from [docs/UPGRADING.md](https://github.com/reekta92/clin-rs/blob/07610be3a38a19ef89cfd7246f4f28c8a4a2a337/docs/UPGRADING.md). Edit the source file, not this wiki page.
 
 # Upgrading to the plaintext-only app
 
