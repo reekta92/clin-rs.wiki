@@ -1,4 +1,4 @@
-> Synced from [docs/BASES_ACCEPTANCE.md](https://github.com/reekta92/clin-rs/blob/56efb2fdfbeea4cb5c22485e4a5792bbbd0f53e6/docs/BASES_ACCEPTANCE.md). Edit the source file, not this wiki page.
+> Synced from [docs/BASES_ACCEPTANCE.md](https://github.com/reekta92/clin-rs/blob/2b823fac746a88adac066bf98dfa4fba8be3e685/docs/BASES_ACCEPTANCE.md). Edit the source file, not this wiki page.
 
 # Bases acceptance checks
 

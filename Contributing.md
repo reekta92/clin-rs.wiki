@@ -1,4 +1,4 @@
-> Synced from [CONTRIBUTING.md](https://github.com/reekta92/clin-rs/blob/56efb2fdfbeea4cb5c22485e4a5792bbbd0f53e6/CONTRIBUTING.md). Edit the source file, not this wiki page.
+> Synced from [CONTRIBUTING.md](https://github.com/reekta92/clin-rs/blob/2b823fac746a88adac066bf98dfa4fba8be3e685/CONTRIBUTING.md). Edit the source file, not this wiki page.
 
 # Contributing to clin
 
@@ -41,7 +41,7 @@ archives so the AUR package can install the same desktop launcher and icons.
 
 | Secret | Source | Used by |
 |---|---|---|
-| `BOT_TOKEN` | Repository bot token with Git write access | Wiki publication; optional release authentication |
+| `BOT_TOKEN` | Optional bot token with discussion write access | Release discussions |
 | `CARGO_REGISTRY_TOKEN` | [crates.io/settings/tokens](https://crates.io/settings/tokens) — publish scope | crates.io publish |
 
 
@@ -121,7 +121,7 @@ The [GitHub Wiki](https://github.com/reekta92/clin-rs/wiki) is generated from al
 
 `.github/workflows/wiki.yml` tests the generator on documentation pull requests and publishes after relevant changes reach `main`. Maintainers can also run **Actions → Sync Wiki → Run workflow** on `main`. New documentation files are discovered automatically; removed files are removed from the wiki. Handwritten pages outside the generated page names are preserved.
 
-Publication uses the existing `BOT_TOKEN` repository secret, which must have Git write access to `reekta92/clin-rs.wiki.git`. Keep this credential in Actions secrets, never in source files. The workflow never exposes it to pull request jobs.
+Publication uses the automatically provided `GITHUB_TOKEN` with `contents: write` permission scoped to the publish job. No additional secret is required for wiki sync. Pull request jobs retain read-only repository access.
 
 Run the generator tests locally:
 
@@ -157,4 +157,4 @@ Open a [feature request](https://github.com/reekta92/clin-rs/issues/new) describ
 
 ## License
 
-By contributing, you agree that your contributions will be licensed under the [GPL-3.0 License](https://github.com/reekta92/clin-rs/blob/56efb2fdfbeea4cb5c22485e4a5792bbbd0f53e6/LICENSE).
+By contributing, you agree that your contributions will be licensed under the [GPL-3.0 License](https://github.com/reekta92/clin-rs/blob/2b823fac746a88adac066bf98dfa4fba8be3e685/LICENSE).

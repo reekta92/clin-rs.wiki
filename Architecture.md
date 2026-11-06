@@ -1,4 +1,4 @@
-> Synced from [docs/ARCHITECTURE.md](https://github.com/reekta92/clin-rs/blob/56efb2fdfbeea4cb5c22485e4a5792bbbd0f53e6/docs/ARCHITECTURE.md). Edit the source file, not this wiki page.
+> Synced from [docs/ARCHITECTURE.md](https://github.com/reekta92/clin-rs/blob/2b823fac746a88adac066bf98dfa4fba8be3e685/docs/ARCHITECTURE.md). Edit the source file, not this wiki page.
 
 # Architecture
 
@@ -425,6 +425,10 @@ Graph construction, physics, spatial indexing, viewport, and rendering live in [
 ---
 
 Other background work includes catalog enumeration, search, folder previews, image decoding, and recovery persistence. Worker results are installed by the host loop; Editor deliberately defers generic queues until it exits. Feature flags gate worker startup (image worker changes require restart).
+
+The main and Editor loops share a 60 Hz pacing limit so rapid input cannot trigger
+unbounded redraws. Idle views still wait for events without redrawing;
+work that already exceeds the frame interval incurs no additional pacing delay.
 
 ## Key Patterns
 
