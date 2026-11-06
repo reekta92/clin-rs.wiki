@@ -1,4 +1,4 @@
-> Synced from [docs/INDEX.md](https://github.com/reekta92/clin-rs/blob/2b823fac746a88adac066bf98dfa4fba8be3e685/docs/INDEX.md). Edit the source file, not this wiki page.
+> Synced from [docs/INDEX.md](https://github.com/reekta92/clin-rs/blob/3965a309225ac9f8683e75875edb36bd701f92ba/docs/INDEX.md). Edit the source file, not this wiki page.
 
 # clin-rs Documentation
 
@@ -6,7 +6,8 @@ Welcome to clin-rs technical documentation. This index lists all documentation f
 
 These documents are also available in the [GitHub Wiki](https://github.com/reekta92/clin-rs/wiki), automatically synced from `main`. Edit repository source files to update the wiki.
 
-For installation, quickstart, and general project info, see the [README.md](Overview).
+For a quick start and project overview, see the [README.md](Overview).
+See [Installation](Installation) for platform instructions and [CLI commands](Cli) for shell workflows.
 
 ---
 
@@ -42,7 +43,9 @@ For installation, quickstart, and general project info, see the [README.md](Over
 
 ## Configuration
 
-- [README.md](Overview) — Quickstart, config example, keybind files, CLI commands
+- [README.md](Overview) — Overview, installation choices, and quick start
+- [INSTALLATION.md](Installation) — Platform instructions, terminal setup, and optional tools
+- [CLI.md](Cli) — Commands, shell input, templates, and configuration paths
 - [CONFIG_REFERENCE.md](Configuration-Reference) — Full configuration reference: all config options, preset keybind files, graf config sections
 - [KEYBIND_PRESETS.md](Keybind-Presets) — Keybind presets: Helix, Vim, and Emacs presets and sequence syntax
 ---

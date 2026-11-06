@@ -5,6 +5,7 @@ Bases.md
 Calendar.md
 Canvas.md
 Changelog.md
+Cli.md
 Command-Palette.md
 Configuration-Reference.md
 Contributing.md
@@ -17,6 +18,7 @@ Graph-View.md
 Help.md
 Home.md
 Image-Rendering.md
+Installation.md
 Keybind-Presets.md
 List-View.md
 Outline.md

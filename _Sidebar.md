@@ -3,9 +3,9 @@
 ## Getting started
 
 - [Overview](Overview)
-- [Installation](Overview#installation)
+- [Installation](Installation)
 - [Quick start](Overview#quick-start)
-- [CLI commands](Overview#cli-commands)
+- [CLI commands](Cli)
 
 ## Documentation
 
@@ -14,6 +14,7 @@
 - [Bases Acceptance](Bases-Acceptance)
 - [Calendar](Calendar)
 - [Canvas](Canvas)
+- [Cli](Cli)
 - [Command Palette](Command-Palette)
 - [Configuration Reference](Configuration-Reference)
 - [Dependency Patches](Dependency-Patches)
@@ -24,6 +25,7 @@
 - [Graph View](Graph-View)
 - [Help](Help)
 - [Image Rendering](Image-Rendering)
+- [Installation](Installation)
 - [Keybind Presets](Keybind-Presets)
 - [List View](List-View)
 - [Outline](Outline)

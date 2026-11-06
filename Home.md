@@ -7,9 +7,9 @@ Pages are generated from `main`. To change documentation, edit the source file l
 ## Getting started
 
 - [Overview](Overview)
-- [Installation](Overview#installation)
+- [Installation](Installation)
 - [Quick start](Overview#quick-start)
-- [CLI commands](Overview#cli-commands)
+- [CLI commands](Cli)
 
 ## Documentation
 
@@ -18,6 +18,7 @@ Pages are generated from `main`. To change documentation, edit the source file l
 - [Bases Acceptance](Bases-Acceptance)
 - [Calendar](Calendar)
 - [Canvas](Canvas)
+- [Cli](Cli)
 - [Command Palette](Command-Palette)
 - [Configuration Reference](Configuration-Reference)
 - [Dependency Patches](Dependency-Patches)
@@ -28,6 +29,7 @@ Pages are generated from `main`. To change documentation, edit the source file l
 - [Graph View](Graph-View)
 - [Help](Help)
 - [Image Rendering](Image-Rendering)
+- [Installation](Installation)
 - [Keybind Presets](Keybind-Presets)
 - [List View](List-View)
 - [Outline](Outline)
