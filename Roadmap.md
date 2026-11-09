@@ -1,4 +1,4 @@
-> Synced from [ROADMAP.md](https://github.com/reekta92/clin-rs/blob/b7661b1a80128bdc643fa796675bed2235587a0e/ROADMAP.md). Edit the source file, not this wiki page.
+> Synced from [ROADMAP.md](https://github.com/reekta92/clin-rs/blob/c0cb703c40d9bf443d773472995f94e64cc0edfa/ROADMAP.md). Edit the source file, not this wiki page.
 
 # Roadmap
 
@@ -6,6 +6,10 @@ Project-level ideas are not release commitments. Current functionality is
 documented in the [README](Overview) and [documentation index](Documentation-Index).
 Use the [release checklist](Release-Checklist) for candidate acceptance;
 track individual proposals and blockers in GitHub issues.
+
+## Goal before v1.0.0 - 80% complete
+
+CLI automation for scripting and agent interaction for those who wants to automate or access the features of the project from the shell rather than launching the TUI. Polishing of UI elements especially the hints and help sections across the app to make it more user friendly. Performance check for each individual canvas view: `pinstar`, `graf` and `draw-rs`. Bug fixing especialy related to file managing features.
 
 ## Completed
 
