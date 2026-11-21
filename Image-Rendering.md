@@ -1,4 +1,4 @@
-> Synced from [docs/IMAGE_RENDERING.md](https://github.com/reekta92/clin-rs/blob/c0cb703c40d9bf443d773472995f94e64cc0edfa/docs/IMAGE_RENDERING.md). Edit the source file, not this wiki page.
+> Synced from [docs/IMAGE_RENDERING.md](https://github.com/reekta92/clin-rs/blob/dddb6ab2bcc381b362bc9909f5a9bd4c63264a29/docs/IMAGE_RENDERING.md). Edit the source file, not this wiki page.
 
 # Image Rendering
 
