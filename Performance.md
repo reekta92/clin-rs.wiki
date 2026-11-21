@@ -1,4 +1,4 @@
-> Synced from [docs/PERFORMANCE.md](https://github.com/reekta92/clin-rs/blob/dddb6ab2bcc381b362bc9909f5a9bd4c63264a29/docs/PERFORMANCE.md). Edit the source file, not this wiki page.
+> Synced from [docs/PERFORMANCE.md](https://github.com/reekta92/clin-rs/blob/ed701481bb1d53e335d72cee6f09fddf35db0117/docs/PERFORMANCE.md). Edit the source file, not this wiki page.
 
 # Performance checks and resource ownership
 
