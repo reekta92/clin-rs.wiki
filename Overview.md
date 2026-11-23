@@ -1,9 +1,9 @@
-> Synced from [README.md](https://github.com/reekta92/clin-rs/blob/c143f7659a850fcecaaab635400b7cf40f21d91e/README.md). Edit the source file, not this wiki page.
+> Synced from [README.md](https://github.com/reekta92/clin-rs/blob/1f20e9feafbfd7f4d7c32824eb6ac26ce6be82fd/README.md). Edit the source file, not this wiki page.
 
 <div align="center">
 
 <p align="center">
-  <img width="256" height="256" alt="clin logo" src="https://raw.githubusercontent.com/reekta92/clin-rs/c143f7659a850fcecaaab635400b7cf40f21d91e/assets/icon.svg" />
+  <img width="256" height="256" alt="clin logo" src="https://raw.githubusercontent.com/reekta92/clin-rs/1f20e9feafbfd7f4d7c32824eb6ac26ce6be82fd/assets/icon.svg" />
 </p>
 
 # clin
@@ -16,7 +16,7 @@ Write, connect, organize, and schedule notes in one terminal app.
 [![GitHub release](https://img.shields.io/github/v/release/reekta92/clin-rs.svg?logo=github)](https://github.com/reekta92/clin-rs/releases)
 [![CI](https://github.com/reekta92/clin-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/reekta92/clin-rs/actions/workflows/ci.yml)
 [![last commit](https://img.shields.io/github/last-commit/reekta92/clin-rs.svg)](https://github.com/reekta92/clin-rs/commits/main)
-[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](https://github.com/reekta92/clin-rs/blob/c143f7659a850fcecaaab635400b7cf40f21d91e/LICENSE)
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](https://github.com/reekta92/clin-rs/blob/1f20e9feafbfd7f4d7c32824eb6ac26ce6be82fd/LICENSE)
 
 [Features](#features) · [Install](#installation) · [Quick start](#quick-start) · [Wiki](https://github.com/reekta92/clin-rs/wiki)
 
@@ -140,7 +140,7 @@ The Wiki syncs from `main`; documentation changes belong in the repository sourc
 
 ## Support & credits
 
-Support development on [Patreon](https://www.patreon.com/MehmetDag/posts/clin-rs-project-163784358). Licensed under [GPL-3.0](https://github.com/reekta92/clin-rs/blob/c143f7659a850fcecaaab635400b7cf40f21d91e/LICENSE).
+Support development on [Patreon](https://www.patreon.com/MehmetDag/posts/clin-rs-project-163784358). Licensed under [GPL-3.0](https://github.com/reekta92/clin-rs/blob/1f20e9feafbfd7f4d7c32824eb6ac26ce6be82fd/LICENSE).
 
 Built with [Ratatui](https://ratatui.rs), [Crossterm](https://github.com/crossterm-rs/crossterm), [graf](https://github.com/reekta92/graf), [pinstar](https://github.com/reekta92/pinstar), and [draw-rs](https://github.com/reekta92/draw-rs). Markdown previews use comrak and syntect.
 
