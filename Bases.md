@@ -1,4 +1,4 @@
-> Synced from [docs/BASES.md](https://github.com/reekta92/clin-rs/blob/1f20e9feafbfd7f4d7c32824eb6ac26ce6be82fd/docs/BASES.md). Edit the source file, not this wiki page.
+> Synced from [docs/BASES.md](https://github.com/reekta92/clin-rs/blob/f04f89340e06769195d41aee838cb87ddfff4355/docs/BASES.md). Edit the source file, not this wiki page.
 
 # Bases
 
@@ -8,7 +8,7 @@ implemented. Obsidian runtime parity has not been demonstrated.
 
 ## Open and navigate
 
-Open a `.base` file from the notes list, or use `clin notes open TITLE`.
+Open a `.base` file from the notes list, or use `clin tui --open PATH.base`.
 `[features] bases_view` enables the view (default enabled). The first saved view
 opens by default. Create a base through Notes' **Create New → Bases (.base)**
 selector or command palette's **Create Bases File** action. The selector uses the

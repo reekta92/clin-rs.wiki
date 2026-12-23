@@ -1,4 +1,4 @@
-> Synced from [docs/CANVAS.md](https://github.com/reekta92/clin-rs/blob/1f20e9feafbfd7f4d7c32824eb6ac26ce6be82fd/docs/CANVAS.md). Edit the source file, not this wiki page.
+> Synced from [docs/CANVAS.md](https://github.com/reekta92/clin-rs/blob/f04f89340e06769195d41aee838cb87ddfff4355/docs/CANVAS.md). Edit the source file, not this wiki page.
 
 # Canvas View (Pinstar)
 
@@ -10,7 +10,7 @@ Technical docs for the pinstar canvas module — an Obsidian-compatible node/edg
 
 The canvas view provides an infinite 2D space for visual note mapping. Users can place text nodes, link to files/URLs, group nodes, and connect them with edges. Canvas files use the `.canvas` extension and follow Obsidian's canvas JSON schema for compatibility.
 
-**Source:** upstream [`pinstar`](https://github.com/reekta92/pinstar) crate (immutable revision selected in `Cargo.toml`, `images` and `mermaid-preview` features) — clin integrates it through `src/pinstar_adapter.rs` (`PinstarPlugin`), which owns clin keybinds, host status integration, the image file dialog, the system clipboard and per-vault preferences. Canvas engine modules (`state`, `input`, `render`, `data`, plus `formats` for Mermaid/DOT/PlantUML) live in the upstream crate. For local compatibility checks, use `python3 scripts/check_upstream.py ../pinstar` from the Clin root; this tests the candidate without changing Clin's pin or lockfile. See [checking upstream libraries](Contributing#checking-upstream-libraries).
+**Source:** upstream [`pinstar`](https://github.com/reekta92/pinstar) crate (registry version locked in `Cargo.lock`, `images` and `mermaid-preview` features) — clin integrates it through `src/pinstar_adapter.rs` (`PinstarPlugin`), which owns clin keybinds, host status integration, the image file dialog, the system clipboard and per-vault preferences. Canvas engine modules (`state`, `input`, `render`, `data`, plus `formats` for Mermaid/DOT/PlantUML) live in the upstream crate. For local compatibility checks, use `python3 scripts/check_upstream.py ../pinstar` from the Clin root; this tests the candidate without changing Clin's manifest or lockfile. See [checking upstream libraries](Contributing#checking-upstream-libraries).
 
 ---
 

@@ -1,4 +1,4 @@
-> Synced from [docs/COMMAND_PALETTE.md](https://github.com/reekta92/clin-rs/blob/1f20e9feafbfd7f4d7c32824eb6ac26ce6be82fd/docs/COMMAND_PALETTE.md). Edit the source file, not this wiki page.
+> Synced from [docs/COMMAND_PALETTE.md](https://github.com/reekta92/clin-rs/blob/f04f89340e06769195d41aee838cb87ddfff4355/docs/COMMAND_PALETTE.md). Edit the source file, not this wiki page.
 
 # Command Palette
 
@@ -111,7 +111,13 @@ In another terminal, with MarkItDown or Pandoc installed:
 ```sh
 CLIN_IMPORT_SIMULATION_URL=http://127.0.0.1:49150/imports cargo test --locked --test import_e2e url_import_simulation -- --ignored --exact
 CLIN_IMPORT_SIMULATION_URL=http://127.0.0.1:49150/imports cargo test --locked --lib actions::import::tests::url_download_can_cancel_a_pending_response -- --ignored --exact
+CLIN_IMPORT_SIMULATION_URL=http://127.0.0.1:49150/imports cargo test --locked --test cli_rework import_url_cli_simulation -- --ignored --exact
 ```
+
+The CLI acceptance test uses controlled converter executables to verify publication,
+fallback warnings, and failure handling; it does not establish PDF conversion or
+article extraction quality. It also covers native plain-text import and append,
+HTTP errors, unresolved redirects, empty input, and declared/streamed response limits.
 
 ## Execution
 

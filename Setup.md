@@ -1,4 +1,4 @@
-> Synced from [docs/SETUP.md](https://github.com/reekta92/clin-rs/blob/1f20e9feafbfd7f4d7c32824eb6ac26ce6be82fd/docs/SETUP.md). Edit the source file, not this wiki page.
+> Synced from [docs/SETUP.md](https://github.com/reekta92/clin-rs/blob/f04f89340e06769195d41aee838cb87ddfff4355/docs/SETUP.md). Edit the source file, not this wiki page.
 
 # Setup Wizard
 
@@ -12,7 +12,7 @@ Technical docs for the setup wizard (`ViewMode::Setup`) — a first-run / onboar
 
 `ViewMode::Setup` is a first-run wizard, reopenable from command palette. It
 selects vault plus appearance and keybind preset. Vault changes rebootstrap
-same process; content is never copied. Use `clin storage migrate` explicitly.
+same process; content is never copied. Use `clin maintenance migrate --from SOURCE --yes` explicitly.
 
 Palette-launched Theme and Navigation Preset selectors stay inside the palette.
 Changes preview immediately but remain pending until **Finish Setup**; Cancel

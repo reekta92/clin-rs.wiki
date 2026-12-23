@@ -1,4 +1,4 @@
-> Synced from [docs/DEPENDENCY_PATCHES.md](https://github.com/reekta92/clin-rs/blob/1f20e9feafbfd7f4d7c32824eb6ac26ce6be82fd/docs/DEPENDENCY_PATCHES.md). Edit the source file, not this wiki page.
+> Synced from [docs/DEPENDENCY_PATCHES.md](https://github.com/reekta92/clin-rs/blob/f04f89340e06769195d41aee838cb87ddfff4355/docs/DEPENDENCY_PATCHES.md). Edit the source file, not this wiki page.
 
 # Dependency compatibility
 
@@ -23,7 +23,8 @@ distrusted intermediate certificates), preserving the same compiler minimum.
 
 ## Mermaid YAML backend
 
-Pinstar 1.1.6 and `merman-core-clin 0.6.1` are published on crates.io.
+Pinstar 1.1.7 and `merman-core-clin 0.6.1` are published on crates.io.
+Clin uses Pinstar’s validated node and edge edits to preserve Canvas extension fields.
 Pinstar provides native flowchart, sequence, ER and state previews alongside
 independent image codec selection. It enables the parser features those
 previews use. The standalone parser still enables Gantt by default.
@@ -42,6 +43,12 @@ there is no compatibility wrapper or second semantic value model.
 still uses unsafe code. Dependency policy rejects unknown registries and Git
 sources and retains the existing maintenance exceptions for bincode
 (`RUSTSEC-2025-0141`) and paste (`RUSTSEC-2024-0436`).
+
+## Drawing validation
+
+Draw 0.1.5 provides finite-geometry validation and the transactional item APIs
+used by `clin draw`. Both local builds and Cargo packages use the registry
+release, so packaging no longer substitutes a version without these checks.
 
 ## Date and calendar dependencies
 

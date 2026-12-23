@@ -1,4 +1,4 @@
-> Synced from [docs/KEYBIND_PRESETS.md](https://github.com/reekta92/clin-rs/blob/1f20e9feafbfd7f4d7c32824eb6ac26ce6be82fd/docs/KEYBIND_PRESETS.md). Edit the source file, not this wiki page.
+> Synced from [docs/KEYBIND_PRESETS.md](https://github.com/reekta92/clin-rs/blob/f04f89340e06769195d41aee838cb87ddfff4355/docs/KEYBIND_PRESETS.md). Edit the source file, not this wiki page.
 
 # Keybind Presets
 
@@ -12,7 +12,9 @@ These presets apply to all navigation surfaces throughout the application (such 
 
 ## Configuration
 
-Set the preset under `[core]` in the active configuration file; `clin config show` prints its path. Keybind files are stored at `<config-dir>/keybinds/<preset>.toml`.
+Set the preset under `[core]` in the active configuration file; `clin config path` prints its path. Keybind files are stored at `<config-dir>/keybinds/<preset>.toml`.
+
+Use `clin keybinds get/export/set/reset` for automation; `--preset default|helix|vim|emacs` selects a file without changing the active preset. `keybinds set SCOPE ACTION` with no key combinations writes an explicit empty override and disables that action. Reset requires `--yes`. See [CLI keybindings](Cli#keybindings).
 
 ```toml
 [core]
