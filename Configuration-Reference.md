@@ -1,4 +1,4 @@
-> Synced from [docs/CONFIG_REFERENCE.md](https://github.com/reekta92/clin-rs/blob/3693f7da939a3fc5058073e54a6ac3260b25b1e6/docs/CONFIG_REFERENCE.md). Edit the source file, not this wiki page.
+> Synced from [docs/CONFIG_REFERENCE.md](https://github.com/reekta92/clin-rs/blob/59eb00253b81c99e8010fb52ba3aa368bfe125e6/docs/CONFIG_REFERENCE.md). Edit the source file, not this wiki page.
 
 # Configuration Reference
 
@@ -783,6 +783,9 @@ edit a property.
 | `delete_connection` | `d` | Delete connection |
 | `rename_node` | `r` | Rename selected node |
 | `resize_mode` | `s` | Enter resize mode |
+| `copy_nodes` | `y` | Copy selected node(s) |
+| `paste_nodes` | `v` | Paste copied node(s) |
+| `duplicate_nodes` | `u` | Duplicate selected node(s) |
 | `set_color` | `o` | Set color of selected node(s) |
 | `delete_node` | `x` | Delete selected node(s) |
 | `delete_all_connections` | `b` | Delete all connections |

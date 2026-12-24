@@ -1,4 +1,4 @@
-> Synced from [docs/CALENDAR.md](https://github.com/reekta92/clin-rs/blob/3693f7da939a3fc5058073e54a6ac3260b25b1e6/docs/CALENDAR.md). Edit the source file, not this wiki page.
+> Synced from [docs/CALENDAR.md](https://github.com/reekta92/clin-rs/blob/59eb00253b81c99e8010fb52ba3aa368bfe125e6/docs/CALENDAR.md). Edit the source file, not this wiki page.
 
 # Calendar
 
@@ -96,7 +96,7 @@ Per-vault data lives in `.clin/calendar.json`, including cached remote content, 
 
 ## Local protocol verification
 
-The committed [Postman simulation](https://github.com/reekta92/clin-rs/blob/3693f7da939a3fc5058073e54a6ac3260b25b1e6/postman/simulations/calendar.sim.yaml) models RFC 4791 discovery, calendar-query, conditional writes, conflicts, and outages. It uses local state and requires no provider credentials or Postman workspace publication.
+The committed [Postman simulation](https://github.com/reekta92/clin-rs/blob/59eb00253b81c99e8010fb52ba3aa368bfe125e6/postman/simulations/calendar.sim.yaml) models RFC 4791 discovery, calendar-query, conditional writes, conflicts, and outages. It uses local state and requires no provider credentials or Postman workspace publication.
 
 ```sh
 postman simulation run postman/simulations/calendar.sim.yaml --port 49147 --no-history
@@ -116,4 +116,4 @@ The headless CLI uses the same synchronization owner and supports exact account 
 CLIN_CALDAV_TEST_URL=http://127.0.0.1:49147/caldav/ cargo test --locked --test cli_rework calendar_sync_cli_simulation -- --ignored --exact
 ```
 
-The fixture's local control routes expose authentication failures, delayed responses, and failures after a selected number of successful conditional writes. Delayed PUT replies occur after the fixture persists the remote write, so an observed client timeout cannot be mistaken for evidence that the write failed. These are repository-authored protocol scenarios, without a provider-specific contract or real account verification. The [simulation context](https://github.com/reekta92/clin-rs/blob/3693f7da939a3fc5058073e54a6ac3260b25b1e6/postman/simulations/calendar.context.yaml) records the scope of exercised evidence.
+The fixture's local control routes expose authentication failures, delayed responses, and failures after a selected number of successful conditional writes. Delayed PUT replies occur after the fixture persists the remote write, so an observed client timeout cannot be mistaken for evidence that the write failed. These are repository-authored protocol scenarios, without a provider-specific contract or real account verification. The [simulation context](https://github.com/reekta92/clin-rs/blob/59eb00253b81c99e8010fb52ba3aa368bfe125e6/postman/simulations/calendar.context.yaml) records the scope of exercised evidence.

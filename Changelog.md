@@ -1,9 +1,20 @@
-> Synced from [CHANGELOG.md](https://github.com/reekta92/clin-rs/blob/3693f7da939a3fc5058073e54a6ac3260b25b1e6/CHANGELOG.md). Edit the source file, not this wiki page.
+> Synced from [CHANGELOG.md](https://github.com/reekta92/clin-rs/blob/59eb00253b81c99e8010fb52ba3aa368bfe125e6/CHANGELOG.md). Edit the source file, not this wiki page.
 
 # Changelog
 
 All notable changes to clin are documented in this file.
 
+## [1.0.1] - 2026-12-24
+
+### Added
+
+- Add categorical icons for unsupported filetypes (#338)
+- Manage multiple events per note (#337)
+
+### Fixed
+
+- Move test modules to file ends and drop redundant homepage (#339)
+- Prevent VS16/ZWJ emoji row drift and highlight misalignment (#336)
 ## [1.0.0] - 2026-12-23
 
 ### Added
@@ -24,6 +35,10 @@ All notable changes to clin are documented in this file.
 - Bump which from 8.0.6 to 8.0.7 (#325)
 - Bump tokio from 1.54.1 to 1.54.2 (#326)
 - Bump serde from 1.0.229 to 1.0.230 (#316)
+
+### Release
+
+- V1.0.0
 ## [0.14.3] - 2026-12-08
 
 ### Added
