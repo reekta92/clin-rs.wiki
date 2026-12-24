@@ -1,4 +1,4 @@
-> Synced from [docs/CLI_ACTION_COVERAGE.md](https://github.com/reekta92/clin-rs/blob/f04f89340e06769195d41aee838cb87ddfff4355/docs/CLI_ACTION_COVERAGE.md). Edit the source file, not this wiki page.
+> Synced from [docs/CLI_ACTION_COVERAGE.md](https://github.com/reekta92/clin-rs/blob/3693f7da939a3fc5058073e54a6ac3260b25b1e6/docs/CLI_ACTION_COVERAGE.md). Edit the source file, not this wiki page.
 
 # Saved-data CLI action coverage
 
@@ -86,6 +86,7 @@ purge; that UI is not represented by the action registry.
 | registry | `bases.undo` | Excluded — Undo: history belongs to a running session; saved commands use revisions and explicit payloads. |
 | registry | `calendar.export` | `calendar export` |
 | registry | `calendar.import` | `calendar import` |
+| registry | `calendar.manage_note_events` | `calendar events create`, `calendar events update`, `calendar events delete`, `calendar links add`, `calendar links remove` |
 | registry | `calendar.new` | `calendar events create` |
 | registry | `calendar.open` | Excluded — Session: active view, focus, navigation, or popup state; live TUI/IPC is outside scope. |
 | registry | `calendar.schedule_note` | `calendar events create`, `calendar links add`, `notes properties set` |

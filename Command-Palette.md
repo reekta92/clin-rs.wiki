@@ -1,4 +1,4 @@
-> Synced from [docs/COMMAND_PALETTE.md](https://github.com/reekta92/clin-rs/blob/f04f89340e06769195d41aee838cb87ddfff4355/docs/COMMAND_PALETTE.md). Edit the source file, not this wiki page.
+> Synced from [docs/COMMAND_PALETTE.md](https://github.com/reekta92/clin-rs/blob/3693f7da939a3fc5058073e54a6ac3260b25b1e6/docs/COMMAND_PALETTE.md). Edit the source file, not this wiki page.
 
 # Command Palette
 
@@ -73,7 +73,7 @@ Unknown IDs are denied. A registration test checks unique IDs and complete class
 | Graph | Live legend, minimap, and orphan settings |
 | Bases | Guarded public operations and public Bases creation in the active file's parent folder |
 | Canvas | Image insertion through Canvas history, raw-editor synchronization, and fallible save |
-| Calendar | New event, iCalendar import/export, CalDAV sync; Schedule Note starts from a selected Markdown note in Notes |
+| Calendar | New event, iCalendar import/export, CalDAV sync; Schedule Note and Manage Note Events start from a selected Markdown note in Notes |
 | Draw, Outline, Help | Shared settings and valid navigation |
 | Setup | Pending theme/preset selectors, Finish Setup, and Cancel Setup only |
 

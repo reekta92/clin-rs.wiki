@@ -1,4 +1,4 @@
-> Synced from [docs/CALENDAR.md](https://github.com/reekta92/clin-rs/blob/f04f89340e06769195d41aee838cb87ddfff4355/docs/CALENDAR.md). Edit the source file, not this wiki page.
+> Synced from [docs/CALENDAR.md](https://github.com/reekta92/clin-rs/blob/3693f7da939a3fc5058073e54a6ac3260b25b1e6/docs/CALENDAR.md). Edit the source file, not this wiki page.
 
 # Calendar
 
@@ -17,14 +17,14 @@ calendar = true # Controls the Notes widget strip; the Calendar view remains ava
 
 ## Schedule and link notes
 
-Choose **Schedule Note** with a Markdown note selected in Notes, then fill out its event. Alternatively, press `n` in Calendar. Title, start, end, location, description, repeat rule, and calendar are editable. `Tab` changes fields; `Ctrl+S` saves. Validation errors retain your input. `Esc` cancels.
+Choose **Schedule Note** with a Markdown note selected in Notes to add a new event directly, or **Manage Note Events** to view, add, edit, delete, or unlink all events linked to that note. Alternatively, press `n` in Calendar. Title, start, end, location, description, repeat rule, and calendar are editable. `Tab` changes fields; `Ctrl+S` saves. Validation errors retain your input. `Esc` cancels.
 
 - `2026-10-23` specifies an all-day event. Its end date is exclusive: October 23 through October 25 uses end `2026-10-26`.
 - `2026-10-23T10:30` specifies system-local time. An RFC3339 value such as `2026-10-23T10:30:00+03:00` supplies an explicit offset. Ambiguous or nonexistent local times require an offset.
 - Repeat accepts an RFC 5545 RRULE, for example `FREQ=WEEKLY;BYDAY=MO,WE`. Newly entered date-times are stored as UTC, so their recurrence follows UTC across daylight-saving changes. Imported IANA timezone recurrences retain their timezone when their schedule is unchanged.
 - Choose Local, or a discovered writable CalDAV collection. Sync once to discover remote choices. Existing events keep their calendar.
 
-Select a date and event, then press `a` to link or unlink a Markdown note. On an empty date, `a` chooses a note and opens a new event form. Several notes may link to one event. When a date has multiple linked notes, Month cells show the first linked note’s name followed by `+N notes`, counting the remaining unique notes across that date’s events. Dates with multiple events likewise show the first event followed by `+N events`. Week, Day and Agenda show every linked note beneath its event, with each note on its own line. The sidebar event list does the same; selecting a note row selects its event. Press `o` or `Enter`, choose a linked note, and open it in the editor. Leaving that editor returns to Calendar.
+Press `a` in Calendar to pick a Markdown note and open its **Note events** popup. Inside the popup, press `a`/`n` to add another event to the note, `e`/`r`/`Enter` to edit the selected event series, `d`/`x`/`Delete` to delete the event series and unlink it from the note (or clean up a missing event link), `u` to unlink an event without deleting it, or `l` (when a calendar event is selected) to link or unlink that event. One note can hold several linked events in its frontmatter, and several notes may link to one event. When a date has multiple linked notes, Month cells show the first linked note’s name followed by `+N notes`, counting the remaining unique notes across that date’s events. Dates with multiple events likewise show the first event followed by `+N events`. Week, Day and Agenda show every linked note beneath its event, with each note on its own line. The sidebar event list does the same; selecting a note row selects its event. Press `o` or `Enter`, choose a linked note, and open it in the editor. Leaving that editor returns to Calendar.
 
 Links are stored in the note's frontmatter and survive native rename/move:
 
@@ -54,7 +54,7 @@ Use the editor's **Open Link Preview** binding (`Alt+l` by default) with the cur
 | `J`, `K` | Next/previous event in any view |
 | `n`, `e` | New event / edit selected series |
 | `Delete` or `x` | Confirm deletion of the entire series |
-| `a`, `o` or `Enter` | Link/unlink note / open linked note |
+| `a`, `o` or `Enter` | Manage note events / open linked note |
 | `y` | Copy date/event reference |
 | `i`, `E` | Import / export iCalendar |
 | `s`, `r` | Sync CalDAV / reload from disk |
@@ -96,7 +96,7 @@ Per-vault data lives in `.clin/calendar.json`, including cached remote content, 
 
 ## Local protocol verification
 
-The committed [Postman simulation](https://github.com/reekta92/clin-rs/blob/f04f89340e06769195d41aee838cb87ddfff4355/postman/simulations/calendar.sim.yaml) models RFC 4791 discovery, calendar-query, conditional writes, conflicts, and outages. It uses local state and requires no provider credentials or Postman workspace publication.
+The committed [Postman simulation](https://github.com/reekta92/clin-rs/blob/3693f7da939a3fc5058073e54a6ac3260b25b1e6/postman/simulations/calendar.sim.yaml) models RFC 4791 discovery, calendar-query, conditional writes, conflicts, and outages. It uses local state and requires no provider credentials or Postman workspace publication.
 
 ```sh
 postman simulation run postman/simulations/calendar.sim.yaml --port 49147 --no-history
@@ -116,4 +116,4 @@ The headless CLI uses the same synchronization owner and supports exact account 
 CLIN_CALDAV_TEST_URL=http://127.0.0.1:49147/caldav/ cargo test --locked --test cli_rework calendar_sync_cli_simulation -- --ignored --exact
 ```
 
-The fixture's local control routes expose authentication failures, delayed responses, and failures after a selected number of successful conditional writes. Delayed PUT replies occur after the fixture persists the remote write, so an observed client timeout cannot be mistaken for evidence that the write failed. These are repository-authored protocol scenarios, without a provider-specific contract or real account verification. The [simulation context](https://github.com/reekta92/clin-rs/blob/f04f89340e06769195d41aee838cb87ddfff4355/postman/simulations/calendar.context.yaml) records the scope of exercised evidence.
+The fixture's local control routes expose authentication failures, delayed responses, and failures after a selected number of successful conditional writes. Delayed PUT replies occur after the fixture persists the remote write, so an observed client timeout cannot be mistaken for evidence that the write failed. These are repository-authored protocol scenarios, without a provider-specific contract or real account verification. The [simulation context](https://github.com/reekta92/clin-rs/blob/3693f7da939a3fc5058073e54a6ac3260b25b1e6/postman/simulations/calendar.context.yaml) records the scope of exercised evidence.
